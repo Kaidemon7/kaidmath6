@@ -1,0 +1,121 @@
+<html><head><title>Home | Compass</title><link rel="icon" href="_vendor/82e3c4ac2e7208aea8e85ba6ab8bf0e437028a4937c36c359749e97bd5c3471e.png"></head><body dir="ltr">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+<script src="_vendor/3e3369da7645c151f1c69af80aa755e6a123c47b3dc1fbabb42daf674488f029.js"></script><script src="_vendor/9beba3037175e01e9cc3517df72653bac586769d93cc606561f204cc9f520056.js"></script><script type="text/javascript">
+      var gameInstance;
+
+      window.onload = function () {
+        gameInstance = UnityLoader.instantiate("gameContainer", "_vendor/9beba3037175e01e9cc3517df72653bac586769d93cc606561f204cc9f520056.json", {
+          onProgress: UnityProgress,
+          Module: {
+            onRuntimeInitialized: function () {
+              UnityProgress(gameInstance, "complete");
+            },
+          },
+        });
+      };
+    </script>
+    <div class="webgl-content">
+      <div id="gameContainer" style="width: 100%; height: 100%; margin: 0px; padding: 0px; border: 0px; position: relative; background: rgb(0, 0, 0);"><canvas id="#canvas" style="width: 100%; height: 100%; cursor: default;" width="1018" height="926"></canvas><div class="logo Dark" style="display: none;"></div><div class="progress Dark" style="display: none;"><div class="empty" style="width: 0%;"></div><div class="full" style="width: 100%;"></div></div></div>
+    </div>
+    <script src="_vendor/d9f50eacf8f588a0a2ed445b4353aba9176a276a7a1976b73c2df4a258245871.js"></script>
+
+    <!-- Add Firebase products that you want to use -->
+    <script src="_vendor/d6060675ea9d8e36182e5daf2cf213ee51b6dcbee61059bd3e1050e8dc8cc4ac.js"></script>
+    <script src="_vendor/79f6ae80567e69f361f19c08d2f71c57150bcfbb80203d09f0f27e7eea86eea2.js"></script>
+
+    <script src="_vendor/944ad8dc880e66a9531dd332cb3e90bde0fc3e6f0d70d4d8d94d2b3798a26ac1.js"></script>
+    <script src="_vendor/a67cef938d6e5d32ab998c9ec1d9655798cec130344d5b69cb6f8f3761b88bcf.js"></script>
+    <script src="_vendor/929a709c23408f2032b3b46482a0ac7e3ad700b7c2c864b0b8d29368660f5d7d.js"></script>
+
+    <script>
+      initializeFireBase();
+
+      function showAds() {
+        console.log("show ads");
+      }
+      function requestNewAd() {
+        // Show video ad
+        unityAdFinishedCallback();
+      }
+      function unityAdFinishedCallback() {
+        try {
+          if (gameInstance) gameInstance.SendMessage("AdsManager", "OnWebCallback");
+        } catch (error) {
+          console.log(error);
+        }
+      }
+    </script>
+  
+
+
+
+
+
+
+=======
+
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+<script src="_vendor/3e3369da7645c151f1c69af80aa755e6a123c47b3dc1fbabb42daf674488f029.js"></script><script src="_vendor/9beba3037175e01e9cc3517df72653bac586769d93cc606561f204cc9f520056.js"></script><script type="text/javascript">
+      var gameInstance;
+
+      window.onload = function () {
+        gameInstance = UnityLoader.instantiate("gameContainer", "_vendor/9beba3037175e01e9cc3517df72653bac586769d93cc606561f204cc9f520056.json", {
+          onProgress: UnityProgress,
+          Module: {
+            onRuntimeInitialized: function () {
+              UnityProgress(gameInstance, "complete");
+            },
+          },
+        });
+      };
+    </script>
+    <div class="webgl-content">
+      <div id="gameContainer" style="width: 100%; height: 100%; margin: 0px; padding: 0px; border: 0px; position: relative; background: rgb(0, 0, 0);"><canvas id="#canvas" style="width: 100%; height: 100%; cursor: default;" width="1018" height="926"></canvas><div class="logo Dark" style="display: none;"></div><div class="progress Dark" style="display: none;"><div class="empty" style="width: 0%;"></div><div class="full" style="width: 100%;"></div></div></div>
+    </div>
+    <script src="_vendor/d9f50eacf8f588a0a2ed445b4353aba9176a276a7a1976b73c2df4a258245871.js"></script>
+
+    <!-- Add Firebase products that you want to use -->
+    <script src="_vendor/d6060675ea9d8e36182e5daf2cf213ee51b6dcbee61059bd3e1050e8dc8cc4ac.js"></script>
+    <script src="_vendor/79f6ae80567e69f361f19c08d2f71c57150bcfbb80203d09f0f27e7eea86eea2.js"></script>
+
+    <script src="_vendor/944ad8dc880e66a9531dd332cb3e90bde0fc3e6f0d70d4d8d94d2b3798a26ac1.js"></script>
+    <script src="_vendor/a67cef938d6e5d32ab998c9ec1d9655798cec130344d5b69cb6f8f3761b88bcf.js"></script>
+    <script src="_vendor/929a709c23408f2032b3b46482a0ac7e3ad700b7c2c864b0b8d29368660f5d7d.js"></script>
+
+    <script>
+      initializeFireBase();
+
+      function showAds() {
+        console.log("show ads");
+      }
+      function requestNewAd() {
+        // Show video ad
+        unityAdFinishedCallback();
+      }
+      function unityAdFinishedCallback() {
+        try {
+          if (gameInstance) gameInstance.SendMessage("AdsManager", "OnWebCallback");
+        } catch (error) {
+          console.log(error);
+        }
+      }
+    </script>
+  
+
+
+
+
+
+
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; 72c4632bd09cf37fef6884e8f2b6ddff7db3ff09
+<script src="blob:https://gotlgsogl-opensocial.googleusercontent.com/43fddd1c-53cc-4d6d-88c5-93762d972e03" id="a96bf7f9ec45ce9224c9b5b9b42b17b2"></script><script async src="_vendor/827f9ea7014440c0324b8f7391325263e86886608cc32312109af0ab89a3c0ea.js"></script>
+</body></html>
