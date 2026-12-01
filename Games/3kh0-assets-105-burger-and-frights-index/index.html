@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Burger & Frights | 3kh0</title>
+    <script type="text/javascript" src="/js/main.js"></script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0, shrink-to-fit=no" name="viewport" />
+    <link href="images/favicon.png" rel="shortcut icon" type="image/ico" />
+    <link href="images/favicon.png" rel="icon" type="image/ico" />
+    <link href="css/index.css" rel="stylesheet" type="text/css" />
+    <script type="module">
+      import "./js/entities/arms.class.js";
+      import "./js/entities/car.class.js";
+      import "./js/entities/director.class.js";
+      import "./js/entities/environment.class.js";
+      import "./js/entities/ghost.class.js";
+      import "./js/entities/manyfaces.class.js";
+      import "./js/entities/overlay.class.js";
+      import "./js/entities/player.class.js";
+      import "./js/entities/road.class.js";
+      import "./js/entities/scarecrow.class.js";
+      import "./js/entities/spirits.class.js";
+      import "./js/entities/tuoni.class.js";
+      import "./js/entities/train.class.js";
+      import "./js/game/app.class.js";
+    </script>
+  </head>
+  <body>
+    <canvas>
+      Canvas is not supported
+    </canvas>
+
+    <div class="loading">
+      <div class="text">
+        LOADING
+      </div>
+
+      <div class="dash"></div>
+      <div class="dash" style="animation-delay: -2s;"></div>
+      <div class="dash" style="animation-delay: -4s;"></div>
+    </div>
+
+    <a class="show-credits" href="#">SHOW CREDITS</a>
+
+    <div class="credits">
+      <div class="credits-left">
+        <img src="./images/title.png" alt="logo" />
+        <br />
+        <h3>Developed by <a href="_vendor/95f2ea81716f175b3ab032dca1c203ffb9da9014f2fe4909a0ff19a2cd005d80.bin" target="_blank">Donitz</a></h3>
+        <br />
+        <h3>Powered by <a href="_vendor/be9e40b9672b7d79a68ce0c91d7c97b541c7e742d6681c8ed5f43e55e2401e5b.bin" target="_blank">Three.js</a></h3>
+        <br />
+        <h3>Faces created using <a href="_vendor/a862d2878bec2bd6dd043b00ca568eb55cb4b67a1e43d3495688b41528ba50ed.bin" target="_blank">MakeHuman</a></h3>
+        <br />
+        <br />
+        <h3>Models - <small>All ingame models are remixed</small>:</h3>
+        <ul>
+          <li>
+            <h3>The following models are licensed under <a href="_vendor/f96234b795f3267ecee09753d466723b5727d379f621fae0d32bcd46e9129c89.bin" target="_blank">CC0 1.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/ad13f68406089afd4c7aef6d8752df673159e1d0c4229e2923859457bc0fefb2.bin" target="_blank">"Skeleton Unrigged"</a>
+            by knight725
+          </li>
+          <li>
+            <br />
+            <h3>The following models are licensed under <a href="_vendor/bf244986c4a51383da96196a88959d1e78b88e5dad60c0b616be971c63152cc9.bin" target="_blank">CC BY 3.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/dc2d198ccd8b84d2685acea578912000ea236fea85d7333c03669e092828f4a4.bin" target="_blank">"Very Low Poly Human Basemesh"</a>
+            by tweedie
+          </li>
+          <li>
+            <br />
+            <h3>The following models are licensed under <a href="_vendor/54895d592300bdd22f5173efbc43db791e5cf54fb1ba71884099ae91eaa9b452.bin" target="_blank">CC BY 4.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/3ce60432ce1612dd0a6abbc29aeb9e2720dc80e0fe6ab16089712063c1f9ecb6.bin" target="_blank">"Low-Poly Car"</a>
+            by poopoodufu
+          </li>
+          <li>
+            <a href="_vendor/b3e31fc2b0f443b340b677f2fdd423aea1b2caefc0d188833bb473c0bab95c18.bin" target="_blank">"Low-poly Girl"</a>
+            by SingleWay - Razvan Savescu
+          </li>
+          <li>
+            <a href="_vendor/bf94033b958b0884fe8a8479d53ee28009eb1516db181761a0c17dccea75e5a6.bin" target="_blank">"Low Poly Bicycles"</a>
+            by EdwinRC
+          </li>
+        </ul>
+
+        <h3>Textures - <small>All ingame textures are remixed</small>:</h3>
+        <ul>
+          <li>
+            <h3>The following textures are licensed under <a href="_vendor/f96234b795f3267ecee09753d466723b5727d379f621fae0d32bcd46e9129c89.bin" target="_blank">CC0 1.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/f6fee95bc3f5c492ba951a3ab4c5b95af9c9c1cf64dd12265f8102588aab8732.bin" target="_blank">"Two Lane Road Clean 01"</a>
+            by <a href="_vendor/4bc17d68c5cb695a7a98596b8b08a365b66254991cf2cab7331910da770b0f1b.bin" target="_blank">cgbookcase.com</a>
+          </li>
+          <li>
+            "Moss001", "Moss004", "Ground023", "Metal038",<br />
+            "Wood062", "Bricks046", "Concrete030", "Concrete034" by <a href="_vendor/05a5769075d99be4cd7fd562d3e3a760e64a9ef31df80ec61763dc67c0660d64.bin" target="_blank">ambientCG</a>
+          </li>
+          <li>
+            <br />
+            <h3>The following textures are licensed under <a href="_vendor/bf244986c4a51383da96196a88959d1e78b88e5dad60c0b616be971c63152cc9.bin" target="_blank">CC BY 3.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/e8888b9dab8e8bbb2bc791eb3363e3f40f3d761d0b0e8b35d23828f87f1c787e.bin" target="_blank">"Ulukai's space skyboxes"</a>
+            by Calinou
+          </li>
+          <li>
+            <br />
+            <h3>Red skybox created using <a href="_vendor/b85321c53a33fcbc0602678d3e93d813f4597c2cd6c9eb711743fab4516c4504.bin" target="_blank">space-3d</a></h3>
+          </li>
+        </ul>
+      </div>
+
+      <div class="credits-right">
+        <br />
+        <h3>Sounds effects from <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.bin" target="_blank">freesound.org</a> - <small>Most sound effects are remixed and resampled</small>:</h3>
+        <ul>
+          <li>
+            <h3>The following sounds are licensed under <a href="_vendor/f96234b795f3267ecee09753d466723b5727d379f621fae0d32bcd46e9129c89.bin" target="_blank">CC0 1.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/ShortRecord/sounds/521232/" target="_blank">"horror ambient factory #3.mp3"</a>
+            by ShortRecord
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/ShortRecord/sounds/540634/" target="_blank">"Horror ambient.mp3"</a>
+            by ShortRecord
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/vykroft/sounds/369978/" target="_blank">"deep_growl_2.wav"</a>
+            by vykroft
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Nox_Sound/sounds/530908/" target="_blank">"Ambiance_Wind_Forest_Trees_Loop_01.wav"</a>
+            by Nox_Sound
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Nox_Sound/sounds/522222/" target="_blank">"Car_Passby_Exterior.wav"</a>
+            by Nox_Sound
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Litruv/sounds/175944/" target="_blank">"Ghost Whispers"</a>
+            by Litruv
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/lennyboy/sounds/244417/" target="_blank">"ScaryViolins.ogg"</a>
+            by lennyboy
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Fasolt/sounds/113175/" target="_blank">"wind_howling_03.wav"</a>
+            by Fasolt
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Magmi.Soundtracks/sounds/425409/" target="_blank">"Indrustial horror music 01"</a>
+            by Magmi.Soundtracks
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Jasonthedemon/sounds/187736/" target="_blank">"crazy laugh echo.mp3"</a>
+            by Jasonthedemon
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/edtijo/sounds/241071/" target="_blank">"Ambient Guitar Sounds"</a>
+            by edtijo
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Nadia4Sound/sounds/432446/" target="_blank">"sad piano piece .wav"</a>
+            by Nadia4Sound
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/1sticky8/sounds/78483/" target="_blank">"Bike_Wreck.wav"</a>
+            by 1sticky8
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/qubodup/sounds/168709/" target="_blank">"Bell Ring"</a>
+            by qubodup
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/14FPanskaBubik_Lukas/sounds/418531/" target="_blank">"Cycling.WAV"</a>
+            by 14FPanskaBubik_Lukas
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/dangthaiduy007/sounds/341668/" target="_blank">"Jump scare sound"</a>
+            by dangthaiduy007
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/bigmanjoe/sounds/405612/" target="_blank">"Celliliililililili.wav"</a>
+            by bigmanjoe
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/MadamVicious/sounds/218172/" target="_blank">"Woman Evil Laughing.wav"</a>
+            by MadamVicious
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/nick121087/sounds/333832/" target="_blank">"Demonic Woman Scream.wav"</a>
+            by nick121087
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/NachtmahrTV/sounds/556701/" target="_blank">"Ghost Monster Scream"</a>
+            by NachtmahrTV
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/cylon8472/sounds/366672/" target="_blank">"Monster Growl_with Reverb.wav"</a>
+            by cylon8472
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/ldezem/sounds/386174/" target="_blank">"Chain pulley 750kg - Chain pull"</a>
+            by ldezem
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Halgrimm/sounds/169867/" target="_blank">"swoosh"</a>
+            by Halgrimm
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Kievinay/sounds/512389/" target="_blank">"Bass Impact - Ki_01.mp3"</a>
+            by Kievinay
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Heigh-hoo/sounds/81208/" target="_blank">"not_in_service.aif"</a>
+            by Heigh-hoo
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Cman634/sounds/235284/" target="_blank">"Buildup/Jumpscare/Vanish sound"</a>
+            by Cman634
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/magnuswaker/sounds/530919/" target="_blank">"Gut Rip (Unbladed)"</a>
+            by magnuswaker
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Thanra/sounds/178313/" target="_blank">"Male Death Scream"</a>
+            by Thanra
+          </li>
+          <li>
+            <br />
+            <h3>The following sounds are licensed under <a href="_vendor/bf244986c4a51383da96196a88959d1e78b88e5dad60c0b616be971c63152cc9.bin" target="_blank">CC BY 3.0</a>:</h3>
+          </li>
+          <li>
+            <a href="_vendor/a52cf5ddd10b65a2ab7a2c5dd8f89239125b18a1753c569d57c449aaea64cff4.binpeople/Jackie4Ever/sounds/83095/" target="_blank">"tense_shepard_moment_B1.flac"</a>
+            by Jackie4Ever
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

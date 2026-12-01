@@ -1,0 +1,90 @@
+<!DOCTYPE>
+<html>
+<head>
+    <title>Cirrial's Gameplace</title>
+    <meta charset="utf-8">
+    <meta itemprop="description" name="description" property="og:description"
+          content="A bunch of gamelike experiments made by Cirrial. Abandon all hope of finished games.">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+    <link href="styles/styleIndex.css" rel="stylesheet" type="text/css">
+
+    <!--[if lt IE 9]>
+    <script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js"></script>
+    <![endif]-->
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script type="text/javascript">
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                    m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-53819232-1', 'auto');
+        ga('send', 'pageview');
+    </script>
+
+</head>
+<body>
+<div id="wrapper">
+    
+    <div class="section farewell">
+        <p>2021 update:</p>
+        <br>
+        <p>Many of the things linked below no longer function.</p>
+        <p>This site hasn't received an update in over five years, and the death of Flash means this is now an archive of useless files.</p>
+        <p>Given I haven't had time to update the site itself, there's nothing I can really do to preserve the games I've made any more than I already have: by open sourcing the code and assets, as much use as source code for a dead technology is either way.</p>
+        <br>
+        <p>Thank you, whoever you are reading this, for having thought to revisit the cobweb-strewn rotting husk of some random personal site.</p>
+        <br>
+        <p>Memento mori, sic transit gloria mundi, </p>
+        <p>- Cirr
+    </div>
+
+    <div class="section">
+        <h1>Welcome to the Gameplace of Cirrial.</h1>
+
+        <p>This is a list of games that have been made for various competitions and whatnot.</p>
+
+        <p>If you're looking for a game that <del>hasn't been abandoned</del> was abandoned several years ago, might I recommend <a href="sharks/"><del>New</del> Shark
+            Game</a>?</p>
+
+        <p>If you want to get in touch, say hello to my <a href="http://twitter.com/Cirrial">Twitter</a> account.<br>
+            If social media scares you, I have an <a href="mailto:cirrial+website@gmail.com">email address</a> too.</p>
+    </div>
+    <div class="section">
+        <h2>Shark Charity Event Games</h2>
+        <ul>
+            <li><a href="finalbite/">Final Bite</a> (2013)</li>
+            <li><a href="digshark/">Dig Shark</a> (2012)</li>
+        </ul>
+    </div>
+    <div class="section">
+        <h2>Ludum Dare Entries</h2>
+        <ul>
+            <li><a href="ld29/">LD29 - Dream of Depth</a> (2014)</li>
+            <li><a href="ld26/">LD26 - Red Swarm</a> (2013)</li>
+            <li><a href="ld22/">LD22 - Blue Moon</a> (2011)</li>
+            <li><a href="ld20/">LD21 - Aphelion Incident</a> (2011)</li>
+            <li><a href="ld21/">LD20 - Throwbots</a> (2011)</li>
+        </ul>
+    </div>
+    <div class="section">
+        <h2>Other Dead Games</h2>
+        <ul>
+            <li><a href="bungee/">Bungee Grapple Adventures</a> (2011)</li>
+            <li><a href="bubbles/">Bubble Game</a> (2010)</li>
+        </ul>
+    </div>
+    <div class="copyrightNotice">
+        All games and contents thereof except where noted are &copy; Cirrial, 2010-2021.<br>Where source code is made available, it is made available under the <a href="/source-license.txt">MIT License</a>. All rights reserved.
+    </div>
+</div>
+</body>
+</html>

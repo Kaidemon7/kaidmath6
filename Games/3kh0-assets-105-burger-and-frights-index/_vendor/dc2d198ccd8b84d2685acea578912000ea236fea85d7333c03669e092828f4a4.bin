@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html class="h-full scroll-smooth" lang="en">
+  <head>
+    <title>Very Low Poly Human Basemesh - Free Blender 3D Model | BlendSwap</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Very Low Poly Human Basemesh — a free Blender 3D model by tweedie. A low-poly (562 verts) humanoid… Download the .blend file free under CC-BY on BlendSwap.">
+    
+      <meta name="turbo-visit-control" content="reload">
+      <meta name="bs-turbo-drive" content="off">
+      <meta name="turbo-cache-control" content="no-cache">
+    <link rel="canonical" href="https://blendswap.com/blend/6737">
+    <meta property="og:site_name" content="BlendSwap">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Very Low Poly Human Basemesh - Free Blender 3D Model | BlendSwap">
+    <meta property="og:description" content="Very Low Poly Human Basemesh — a free Blender 3D model by tweedie. A low-poly (562 verts) humanoid… Download the .blend file free under CC-BY on BlendSwap.">
+    <meta property="og:url" content="https://blendswap.com/blend/6737">
+    <meta property="og:image" content="https://img.blendswap.com/archive/images/2012/10/blend_55698/tweediez_basemesh_renderpng_big_18a1691e72e890f4186f1d230fab8f46f7be271b.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="BlendSwap">
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="BQZys1qkS2JovVjCMxpimaf7-wqiL4e8ltjhIZ21U7cuyzcemLPvcv1ezdofj48sMRfDWCGCggwYcYSODNCePg" />
+    
+    <link rel="alternate" type="application/atom+xml" title="BlendSwap News" href="https://blendswap.com/news.atom" />
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="stylesheet" href="/assets/application-bf8e2fb2.css" data-turbo-track="reload" />
+<link rel="stylesheet" href="/assets/tailwind-f5cb3607.css" data-turbo-track="reload" />
+    <script type="importmap" data-turbo-track="reload">{
+  "imports": {
+    "application": "/assets/application-087e243c.js",
+    "meta_tracking": "/assets/meta_tracking-fb5b1749.js",
+    "cf_email_decode": "/assets/cf_email_decode-e485a5dc.js",
+    "asset_events": "/assets/asset_events-bf6e3d5f.js",
+    "@hotwired/turbo-rails": "/assets/turbo.min-9fd88cd5.js",
+    "@hotwired/stimulus": "/assets/stimulus.min-4b1e420e.js",
+    "@hotwired/stimulus-loading": "/assets/stimulus-loading-1fc53fe7.js",
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+    "three/addons/controls/OrbitControls.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+    "three/addons/environments/RoomEnvironment.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/environments/RoomEnvironment.js",
+    "three/addons/loaders/RGBELoader.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/RGBELoader.js",
+    "three/addons/loaders/GLTFLoader.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js",
+    "three/addons/loaders/OBJLoader.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/OBJLoader.js",
+    "three/addons/loaders/STLLoader.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/STLLoader.js",
+    "three/addons/utils/BufferGeometryUtils.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js",
+    "three/addons/exporters/OBJExporter.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/exporters/OBJExporter.js",
+    "three/addons/exporters/STLExporter.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/exporters/STLExporter.js",
+    "three/addons/exporters/GLTFExporter.js": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/exporters/GLTFExporter.js",
+    "fflate": "https://cdn.jsdelivr.net/npm/fflate@0.8.2/+esm",
+    "fzstd": "https://cdn.jsdelivr.net/npm/fzstd@0.1.1/+esm",
+    "chart.js": "https://cdn.jsdelivr.net/npm/chart.js@4.4.6/auto/+esm",
+    "/npm/@kurkle/color@0.3.2/+esm": "https://cdn.jsdelivr.net/npm/@kurkle/color@0.3.2/+esm",
+    "sortablejs": "https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/+esm",
+    "react": "https://esm.sh/react@18.3.1",
+    "react-dom": "https://esm.sh/react-dom@18.3.1?external=react",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?external=react,react-dom",
+    "htm": "https://esm.sh/htm@3.1.1",
+    "htm/react": "https://esm.sh/htm@3.1.1/react?external=react,htm",
+    "motion_preview": "/assets/motion_preview-de66b145.js",
+    "material_preview": "/assets/material_preview-8ff43a01.js",
+    "mesh_preview": "/assets/mesh_preview-35eaa723.js",
+    "controllers/adblock_wall_controller": "/assets/controllers/adblock_wall_controller-9c46f964.js",
+    "controllers/ai_compose_controller": "/assets/controllers/ai_compose_controller-429c6ae3.js",
+    "controllers/application": "/assets/controllers/application-3affb389.js",
+    "controllers/asset_view_controller": "/assets/controllers/asset_view_controller-ec350203.js",
+    "controllers/attachment_input_controller": "/assets/controllers/attachment_input_controller-e2aa8677.js",
+    "controllers/auto_dismiss_controller": "/assets/controllers/auto_dismiss_controller-00e2cdf1.js",
+    "controllers/blend_viewer_controller": "/assets/controllers/blend_viewer_controller-46974b27.js",
+    "controllers/blender_version_format_controller": "/assets/controllers/blender_version_format_controller-5d6531c2.js",
+    "controllers/card_source_controller": "/assets/controllers/card_source_controller-982d1f3b.js",
+    "controllers/category_bar_controller": "/assets/controllers/category_bar_controller-4c8ea5c4.js",
+    "controllers/chart_controller": "/assets/controllers/chart_controller-2ae40d22.js",
+    "controllers/check_all_controller": "/assets/controllers/check_all_controller-f80dfa90.js",
+    "controllers/clipboard_controller": "/assets/controllers/clipboard_controller-dfcab1ce.js",
+    "controllers/collapse_controller": "/assets/controllers/collapse_controller-e199a968.js",
+    "controllers/confirm_match_controller": "/assets/controllers/confirm_match_controller-2f7e4631.js",
+    "controllers/convert_controller": "/assets/controllers/convert_controller-80fd7f2d.js",
+    "controllers/credit_reward_controller": "/assets/controllers/credit_reward_controller-591d6723.js",
+    "controllers/deferred_form_controller": "/assets/controllers/deferred_form_controller-00c7235d.js",
+    "controllers/download_button_controller": "/assets/controllers/download_button_controller-a07c0e68.js",
+    "controllers/download_delay_controller": "/assets/controllers/download_delay_controller-751b4c83.js",
+    "controllers/dropdown_controller": "/assets/controllers/dropdown_controller-9eb90c00.js",
+    "controllers/dropzone_controller": "/assets/controllers/dropzone_controller-bc4bae4a.js",
+    "controllers/expandable_controller": "/assets/controllers/expandable_controller-025c26b8.js",
+    "controllers/explicit_controller": "/assets/controllers/explicit_controller-3baa988d.js",
+    "controllers/frame_poll_controller": "/assets/controllers/frame_poll_controller-d14122b8.js",
+    "controllers/gallery_controller": "/assets/controllers/gallery_controller-770f33cf.js",
+    "controllers/hero_scene_controller": "/assets/controllers/hero_scene_controller-1b4602f0.js",
+    "controllers/in_view_controller": "/assets/controllers/in_view_controller-54f337b6.js",
+    "controllers": "/assets/controllers/index-ee64e1f1.js",
+    "controllers/material_preview_controller": "/assets/controllers/material_preview_controller-3b5694ed.js",
+    "controllers/mesh_viewer_controller": "/assets/controllers/mesh_viewer_controller-a3db9a63.js",
+    "controllers/message_poll_controller": "/assets/controllers/message_poll_controller-ee5b1711.js",
+    "controllers/mixamo_rig_controller": "/assets/controllers/mixamo_rig_controller-2e60740a.js",
+    "controllers/mobile_nav_controller": "/assets/controllers/mobile_nav_controller-3aae41c7.js",
+    "controllers/modal_controller": "/assets/controllers/modal_controller-544b6786.js",
+    "controllers/nav_mode_controller": "/assets/controllers/nav_mode_controller-9f7c4dfb.js",
+    "controllers/navbar_controller": "/assets/controllers/navbar_controller-7b188c47.js",
+    "controllers/obfuscated_controller": "/assets/controllers/obfuscated_controller-2f7169c0.js",
+    "controllers/popover_controller": "/assets/controllers/popover_controller-b982ebdf.js",
+    "controllers/remove_row_controller": "/assets/controllers/remove_row_controller-188b7e58.js",
+    "controllers/sortable_controller": "/assets/controllers/sortable_controller-8bff8f26.js",
+    "controllers/spotlight_controller": "/assets/controllers/spotlight_controller-9b3316f4.js",
+    "controllers/studio_feedback_controller": "/assets/controllers/studio_feedback_controller-9dc7fb65.js",
+    "controllers/studio_promo_controller": "/assets/controllers/studio_promo_controller-d35073ba.js",
+    "controllers/submit_for_review_controller": "/assets/controllers/submit_for_review_controller-ca043e16.js",
+    "controllers/support_list_controller": "/assets/controllers/support_list_controller-6190a1dd.js",
+    "controllers/support_widget_controller": "/assets/controllers/support_widget_controller-7d79cd8e.js",
+    "controllers/tag_input_controller": "/assets/controllers/tag_input_controller-274f61ce.js",
+    "controllers/tag_suggestions_controller": "/assets/controllers/tag_suggestions_controller-4248a473.js",
+    "controllers/ticket_fade_controller": "/assets/controllers/ticket_fade_controller-d8f2d537.js",
+    "controllers/toggle_switch_controller": "/assets/controllers/toggle_switch_controller-cb84d2df.js",
+    "controllers/track_controller": "/assets/controllers/track_controller-2559bc19.js",
+    "controllers/turnstile_controller": "/assets/controllers/turnstile_controller-915d84c2.js",
+    "controllers/turnstile_relay_controller": "/assets/controllers/turnstile_relay_controller-19db1ec8.js",
+    "controllers/unsubscribe_form_controller": "/assets/controllers/unsubscribe_form_controller-542ea8b2.js",
+    "controllers/username_check_controller": "/assets/controllers/username_check_controller-a95147f6.js",
+    "controllers/viewer_controller": "/assets/controllers/viewer_controller-6a1c75d2.js",
+    "blend/convert": "/assets/blend/convert-cb81425c.js",
+    "blend/decompress": "/assets/blend/decompress-fd4d87cd.js",
+    "blend/mesh": "/assets/blend/mesh-7b6879ea.js",
+    "blend/reader": "/assets/blend/reader-8e1c1f17.js",
+    "blend/sdna": "/assets/blend/sdna-5105d531.js",
+    "blend/to_three": "/assets/blend/to_three-19903182.js",
+    "blend/viewer": "/assets/blend/viewer-b4979b2e.js",
+    "motion_studio/api": "/assets/motion_studio/api-86808e05.js",
+    "motion_studio": "/assets/motion_studio/index-2e3cf408.js",
+    "motion_studio/studio": "/assets/motion_studio/studio-68d4c81a.js",
+    "texture_studio/api": "/assets/texture_studio/api-43aa5853.js",
+    "texture_studio": "/assets/texture_studio/index-e96eb2c6.js",
+    "texture_studio/studio": "/assets/texture_studio/studio-84a40663.js",
+    "upscale_studio/api": "/assets/upscale_studio/api-04623dc2.js",
+    "upscale_studio": "/assets/upscale_studio/index-a977b998.js",
+    "upscale_studio/studio": "/assets/upscale_studio/studio-873b9f5c.js",
+    "render_studio/api": "/assets/render_studio/api-5f95cc4e.js",
+    "render_studio": "/assets/render_studio/index-afbe5b55.js",
+    "render_studio/studio": "/assets/render_studio/studio-fc8276d6.js",
+    "retopo_studio/api": "/assets/retopo_studio/api-7da57188.js",
+    "retopo_studio": "/assets/retopo_studio/index-e09fb67b.js",
+    "retopo_studio/studio": "/assets/retopo_studio/studio-c6814759.js",
+    "studio_shared/engine_picker": "/assets/studio_shared/engine_picker-0c3a819b.js"
+  }
+}</script>
+<link rel="modulepreload" href="/assets/application-087e243c.js">
+<link rel="modulepreload" href="/assets/meta_tracking-fb5b1749.js">
+<link rel="modulepreload" href="/assets/cf_email_decode-e485a5dc.js">
+<link rel="modulepreload" href="/assets/asset_events-bf6e3d5f.js">
+<link rel="modulepreload" href="/assets/turbo.min-9fd88cd5.js">
+<link rel="modulepreload" href="/assets/stimulus.min-4b1e420e.js">
+<link rel="modulepreload" href="/assets/stimulus-loading-1fc53fe7.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/environments/RoomEnvironment.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/RGBELoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/OBJLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/STLLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/exporters/OBJExporter.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/exporters/STLExporter.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/exporters/GLTFExporter.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/fflate@0.8.2/+esm">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/fzstd@0.1.1/+esm">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/auto/+esm">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/+esm">
+<link rel="modulepreload" href="https://esm.sh/react@18.3.1">
+<link rel="modulepreload" href="https://esm.sh/react-dom@18.3.1?external=react">
+<link rel="modulepreload" href="https://esm.sh/react-dom@18.3.1/client?external=react,react-dom">
+<link rel="modulepreload" href="https://esm.sh/htm@3.1.1">
+<link rel="modulepreload" href="https://esm.sh/htm@3.1.1/react?external=react,htm">
+<link rel="modulepreload" href="/assets/motion_preview-de66b145.js">
+<link rel="modulepreload" href="/assets/material_preview-8ff43a01.js">
+<link rel="modulepreload" href="/assets/mesh_preview-35eaa723.js">
+<link rel="modulepreload" href="/assets/controllers/adblock_wall_controller-9c46f964.js">
+<link rel="modulepreload" href="/assets/controllers/ai_compose_controller-429c6ae3.js">
+<link rel="modulepreload" href="/assets/controllers/application-3affb389.js">
+<link rel="modulepreload" href="/assets/controllers/asset_view_controller-ec350203.js">
+<link rel="modulepreload" href="/assets/controllers/attachment_input_controller-e2aa8677.js">
+<link rel="modulepreload" href="/assets/controllers/auto_dismiss_controller-00e2cdf1.js">
+<link rel="modulepreload" href="/assets/controllers/blend_viewer_controller-46974b27.js">
+<link rel="modulepreload" href="/assets/controllers/blender_version_format_controller-5d6531c2.js">
+<link rel="modulepreload" href="/assets/controllers/card_source_controller-982d1f3b.js">
+<link rel="modulepreload" href="/assets/controllers/category_bar_controller-4c8ea5c4.js">
+<link rel="modulepreload" href="/assets/controllers/chart_controller-2ae40d22.js">
+<link rel="modulepreload" href="/assets/controllers/check_all_controller-f80dfa90.js">
+<link rel="modulepreload" href="/assets/controllers/clipboard_controller-dfcab1ce.js">
+<link rel="modulepreload" href="/assets/controllers/collapse_controller-e199a968.js">
+<link rel="modulepreload" href="/assets/controllers/confirm_match_controller-2f7e4631.js">
+<link rel="modulepreload" href="/assets/controllers/convert_controller-80fd7f2d.js">
+<link rel="modulepreload" href="/assets/controllers/credit_reward_controller-591d6723.js">
+<link rel="modulepreload" href="/assets/controllers/deferred_form_controller-00c7235d.js">
+<link rel="modulepreload" href="/assets/controllers/download_button_controller-a07c0e68.js">
+<link rel="modulepreload" href="/assets/controllers/download_delay_controller-751b4c83.js">
+<link rel="modulepreload" href="/assets/controllers/dropdown_controller-9eb90c00.js">
+<link rel="modulepreload" href="/assets/controllers/dropzone_controller-bc4bae4a.js">
+<link rel="modulepreload" href="/assets/controllers/expandable_controller-025c26b8.js">
+<link rel="modulepreload" href="/assets/controllers/explicit_controller-3baa988d.js">
+<link rel="modulepreload" href="/assets/controllers/frame_poll_controller-d14122b8.js">
+<link rel="modulepreload" href="/assets/controllers/gallery_controller-770f33cf.js">
+<link rel="modulepreload" href="/assets/controllers/hero_scene_controller-1b4602f0.js">
+<link rel="modulepreload" href="/assets/controllers/in_view_controller-54f337b6.js">
+<link rel="modulepreload" href="/assets/controllers/index-ee64e1f1.js">
+<link rel="modulepreload" href="/assets/controllers/material_preview_controller-3b5694ed.js">
+<link rel="modulepreload" href="/assets/controllers/mesh_viewer_controller-a3db9a63.js">
+<link rel="modulepreload" href="/assets/controllers/message_poll_controller-ee5b1711.js">
+<link rel="modulepreload" href="/assets/controllers/mixamo_rig_controller-2e60740a.js">
+<link rel="modulepreload" href="/assets/controllers/mobile_nav_controller-3aae41c7.js">
+<link rel="modulepreload" href="/assets/controllers/modal_controller-544b6786.js">
+<link rel="modulepreload" href="/assets/controllers/nav_mode_controller-9f7c4dfb.js">
+<link rel="modulepreload" href="/assets/controllers/navbar_controller-7b188c47.js">
+<link rel="modulepreload" href="/assets/controllers/obfuscated_controller-2f7169c0.js">
+<link rel="modulepreload" href="/assets/controllers/popover_controller-b982ebdf.js">
+<link rel="modulepreload" href="/assets/controllers/remove_row_controller-188b7e58.js">
+<link rel="modulepreload" href="/assets/controllers/sortable_controller-8bff8f26.js">
+<link rel="modulepreload" href="/assets/controllers/spotlight_controller-9b3316f4.js">
+<link rel="modulepreload" href="/assets/controllers/studio_feedback_controller-9dc7fb65.js">
+<link rel="modulepreload" href="/assets/controllers/studio_promo_controller-d35073ba.js">
+<link rel="modulepreload" href="/assets/controllers/submit_for_review_controller-ca043e16.js">
+<link rel="modulepreload" href="/assets/controllers/support_list_controller-6190a1dd.js">
+<link rel="modulepreload" href="/assets/controllers/support_widget_controller-7d79cd8e.js">
+<link rel="modulepreload" href="/assets/controllers/tag_input_controller-274f61ce.js">
+<link rel="modulepreload" href="/assets/controllers/tag_suggestions_controller-4248a473.js">
+<link rel="modulepreload" href="/assets/controllers/ticket_fade_controller-d8f2d537.js">
+<link rel="modulepreload" href="/assets/controllers/toggle_switch_controller-cb84d2df.js">
+<link rel="modulepreload" href="/assets/controllers/track_controller-2559bc19.js">
+<link rel="modulepreload" href="/assets/controllers/turnstile_controller-915d84c2.js">
+<link rel="modulepreload" href="/assets/controllers/turnstile_relay_controller-19db1ec8.js">
+<link rel="modulepreload" href="/assets/controllers/unsubscribe_form_controller-542ea8b2.js">
+<link rel="modulepreload" href="/assets/controllers/username_check_controller-a95147f6.js">
+<link rel="modulepreload" href="/assets/controllers/viewer_controller-6a1c75d2.js">
+<link rel="modulepreload" href="/assets/blend/convert-cb81425c.js">
+<link rel="modulepreload" href="/assets/blend/decompress-fd4d87cd.js">
+<link rel="modulepreload" href="/assets/blend/mesh-7b6879ea.js">
+<link rel="modulepreload" href="/assets/blend/reader-8e1c1f17.js">
+<link rel="modulepreload" href="/assets/blend/sdna-5105d531.js">
+<link rel="modulepreload" href="/assets/blend/to_three-19903182.js">
+<link rel="modulepreload" href="/assets/blend/viewer-b4979b2e.js">
+<link rel="modulepreload" href="/assets/motion_studio/api-86808e05.js">
+<link rel="modulepreload" href="/assets/motion_studio/index-2e3cf408.js">
+<link rel="modulepreload" href="/assets/motion_studio/studio-68d4c81a.js">
+<link rel="modulepreload" href="/assets/texture_studio/api-43aa5853.js">
+<link rel="modulepreload" href="/assets/texture_studio/index-e96eb2c6.js">
+<link rel="modulepreload" href="/assets/texture_studio/studio-84a40663.js">
+<link rel="modulepreload" href="/assets/upscale_studio/api-04623dc2.js">
+<link rel="modulepreload" href="/assets/upscale_studio/index-a977b998.js">
+<link rel="modulepreload" href="/assets/upscale_studio/studio-873b9f5c.js">
+<link rel="modulepreload" href="/assets/render_studio/api-5f95cc4e.js">
+<link rel="modulepreload" href="/assets/render_studio/index-afbe5b55.js">
+<link rel="modulepreload" href="/assets/render_studio/studio-fc8276d6.js">
+<link rel="modulepreload" href="/assets/retopo_studio/api-7da57188.js">
+<link rel="modulepreload" href="/assets/retopo_studio/index-e09fb67b.js">
+<link rel="modulepreload" href="/assets/retopo_studio/studio-c6814759.js">
+<link rel="modulepreload" href="/assets/studio_shared/engine_picker-0c3a819b.js">
+<script type="module">import "application"</script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+
+      gtag('consent', 'default', {
+        'region': ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"],
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied',
+        'wait_for_update': 500
+      });
+      gtag('consent', 'default', {
+        'ad_storage': 'granted',
+        'ad_user_data': 'granted',
+        'ad_personalization': 'granted',
+        'analytics_storage': 'granted'
+      });
+      gtag('set', 'ads_data_redaction', true);
+    </script>
+
+      <script>function adScriptDone(state){window.adScriptState=state;document.dispatchEvent(new Event("ad-script"))}</script>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3615137607197133" crossorigin="anonymous"
+                onload="adScriptDone('loaded')" onerror="adScriptDone('blocked')"></script>
+
+      <!-- Google tag (gtag.js) -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-BWQHK9DYYS"></script>
+      <script>
+        gtag('js', new Date());
+        gtag('config', 'G-BWQHK9DYYS');
+      </script>
+  </head>
+
+  <body class="h-full font-sans antialiased bg-white text-gray-900"><a href="https://blendswap.com/cdn-cgi/content?id=RB8VfcNX1sra.4Uj4AZg0SA22I5Ee7Vb0c6O_8sdwys-1796011890.4864225-1.2.1.1-CkNyShyM1UtKc204qaiUU91NLWsU0jxlJ5.Xf0XDCoHFav66UxctVq8Ee_ucdUIj" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50" data-controller="navbar">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 shrink-0" href="/">
+              <img class="h-8 w-8" alt="BlendSwap logo" src="/assets/logo-roundel-2cad3e78.svg" />
+              <span class="text-xl font-bold text-gray-900">BlendSwap</span>
+</a>
+            <div class="hidden md:flex items-center gap-6">
+              <a class="inline-flex items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/3d">Free</a>
+              <a class="inline-flex items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/market">Market</a>
+              <a class="inline-flex items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/plans">Plans</a>
+              <span class="hidden lg:inline-flex"><a class="inline-flex items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/3d-mcp-api">MCP &amp; API</a></span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="hidden sm:block">
+              <form data-header-search="true" action="/search" accept-charset="UTF-8" method="get">
+                <div class="flex items-center border border-gray-300 rounded-lg focus-within:ring-2 focus-within:ring-brand-500 focus-within:border-brand-500">
+                  <input type="text" name="keyword" placeholder="Search assets..." value=""
+                    class="w-48 lg:w-64 pl-3 pr-2 py-1.5 text-sm bg-transparent border-none focus:outline-none focus:ring-0">
+                  <svg class="w-4 h-4 mr-2.5 shrink-0 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                  </svg>
+                </div>
+</form>            </div>
+
+              <a class="text-sm font-medium text-gray-600 hover:text-gray-900" href="/login">Log In</a>
+              <a class="text-sm font-medium text-white bg-brand-500 hover:bg-brand-600 px-4 py-1.5 rounded-lg transition" href="/register">Register</a>
+
+            <button class="md:hidden p-2 text-gray-600" data-action="click->navbar#toggleMobile" data-navbar-target="hamburger">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:hidden hidden border-t border-gray-200" data-navbar-target="mobileMenu">
+        <div class="px-4 py-3 space-y-2">
+          <form class="mb-3" data-header-search="true" action="/search" accept-charset="UTF-8" method="get">
+            <div class="flex items-center border border-gray-300 rounded-lg focus-within:ring-2 focus-within:ring-brand-500 focus-within:border-brand-500">
+              <input type="text" name="keyword" placeholder="Search assets..."
+                class="w-full pl-3 pr-2 py-2 text-sm bg-transparent border-none focus:outline-none focus:ring-0">
+              <svg class="w-4 h-4 mr-2.5 shrink-0 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+              </svg>
+            </div>
+</form>          <a class="flex py-2 items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/3d">Free</a>
+          <a class="flex py-2 items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/market">Market</a>
+          <a class="flex py-2 items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/plans">Plans</a>
+          <a class="flex py-2 items-center gap-1 text-sm transition text-gray-600 font-medium hover:text-gray-900" href="/3d-mcp-api">MCP &amp; API</a>
+
+          <div class="border-t border-gray-200 pt-3 mt-3">
+              <div class="flex items-center gap-3">
+                <a class="flex-1 text-center text-sm font-medium text-gray-600 border border-gray-300 rounded-lg py-2 hover:bg-gray-50" href="/login">Log In</a>
+                <a class="flex-1 text-center text-sm font-medium text-white bg-brand-500 hover:bg-brand-600 rounded-lg py-2 transition" href="/register">Register</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <turbo-frame id="flash">
+</turbo-frame>
+
+    </div>
+
+    <main class="min-h-screen">
+      
+  <nav class="bg-gray-900 border-y border-gray-800" data-controller="category-bar">
+  <div class="border-b border-gray-800">
+    <div data-category-bar-target="tabs" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex gap-1 overflow-x-auto scrollbar-none">
+        <a title="Free Blender 3D Models" class="type-tab type-tab-active" href="/3d">
+          <span class="type-tab-icon w-4 h-4" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+          <span>3D Models</span>
+</a>        <a title="Free Blender Tools &amp; Utilities" class="type-tab " href="/tools">
+          <span class="type-tab-icon w-4 h-4" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg></span>
+          <span>Tools</span>
+</a>        <a title="Free Blender Addons" class="type-tab " href="/addons">
+          <span class="type-tab-icon w-4 h-4" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg></span>
+          <span>Addons</span>
+</a>        <a title="Free Blender Materials &amp; Textures" class="type-tab " href="/materials">
+          <span class="type-tab-icon w-4 h-4" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="9" cy="9" r="7"/><circle cx="15" cy="15" r="7"/></svg></span>
+          <span>Materials</span>
+</a>        <a title="Free Blender Simulations &amp; Particles" class="type-tab " href="/simulations">
+          <span class="type-tab-icon w-4 h-4" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg></span>
+          <span>Simulations</span>
+</a>        <a title="Free Blender Themes" class="type-tab " href="/themes">
+          <span class="type-tab-icon w-4 h-4" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="13.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/><circle cx="17.5" cy="10.5" r=".75" fill="currentColor" stroke="none"/><circle cx="8.5" cy="7.5" r=".75" fill="currentColor" stroke="none"/><circle cx="6.5" cy="12.5" r=".75" fill="currentColor" stroke="none"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.555C21.965 6.012 17.461 2 12 2Z"/></svg></span>
+          <span>Themes</span>
+</a>    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 relative">
+    <button type="button" data-category-bar-target="left" data-action="category-bar#scrollLeft"
+            aria-label="Scroll categories left"
+            class="opacity-0 pointer-events-none transition-opacity absolute left-0 inset-y-0 z-10 flex items-center pl-2 pr-6 bg-gradient-to-r from-gray-900 via-gray-900 to-transparent text-gray-300 hover:text-white">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.75 19.5 8.25 12l7.5-7.5"/></svg>
+    </button>
+    <button type="button" data-category-bar-target="right" data-action="category-bar#scrollRight"
+            aria-label="Scroll categories right"
+            class="opacity-0 pointer-events-none transition-opacity absolute right-0 inset-y-0 z-10 flex items-center pr-2 pl-6 bg-gradient-to-l from-gray-900 via-gray-900 to-transparent text-gray-300 hover:text-white">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>
+    </button>
+    <div data-category-bar-target="track" class="flex items-start gap-1.5 overflow-x-auto scrollbar-none scroll-smooth">
+      <a title="Free Blender 3D Models" class="cat-pill " href="/3d">
+        <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="cat-pill-label">All</span>
+</a>        <a title="Free Airplane 3D Models" class="cat-pill " href="/3d/airplane">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+          <span class="cat-pill-label">Airplane</span>
+</a>        <a title="Free Animals 3D Models" class="cat-pill " href="/3d/animals">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.25 16.25h1.5L12 17z"/><path d="M16 14v.5"/><path d="M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309"/><path d="M8 14v.5"/><path d="M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5"/></svg></span>
+          <span class="cat-pill-label">Animals</span>
+</a>        <a title="Free Architecture 3D Models" class="cat-pill " href="/3d/architecture">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
+          <span class="cat-pill-label">Architecture</span>
+</a>        <a title="Free Car 3D Models" class="cat-pill " href="/3d/car">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+          <span class="cat-pill-label">Car</span>
+</a>        <a title="Free Characters 3D Models" class="cat-pill " href="/3d/characters">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>
+          <span class="cat-pill-label">Characters</span>
+</a>        <a title="Free Clothes 3D Models" class="cat-pill " href="/3d/clothes">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/></svg></span>
+          <span class="cat-pill-label">Clothes</span>
+</a>        <a title="Free Electronics 3D Models" class="cat-pill " href="/3d/electronics">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg></span>
+          <span class="cat-pill-label">Electronics</span>
+</a>        <a title="Free Food 3D Models" class="cat-pill " href="/3d/food">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"/><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"/><path d="m2.1 21.8 6.4-6.3"/><path d="m19 5-7 7"/></svg></span>
+          <span class="cat-pill-label">Food</span>
+</a>        <a title="Free Furniture 3D Models" class="cat-pill " href="/3d/furniture">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 11v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"/><path d="M5 18v2"/><path d="M19 18v2"/></svg></span>
+          <span class="cat-pill-label">Furniture</span>
+</a>        <a title="Free Game Engine 3D Models" class="cat-pill " href="/3d/game-engine">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.544-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5Z"/></svg></span>
+          <span class="cat-pill-label">Game Engine</span>
+</a>        <a title="Free Landscapes 3D Models" class="cat-pill " href="/3d/landscapes">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m8 3 4 8 5-5 5 15H2L8 3Z"/><path d="M4.14 15.08c2.62-1.57 5.24-1.57 7.86 0 2.62 1.57 5.24 1.57 7.86 0"/></svg></span>
+          <span class="cat-pill-label">Landscapes</span>
+</a>        <a title="Free Motion Graphics 3D Models" class="cat-pill " href="/3d/motion-graphics">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg></span>
+          <span class="cat-pill-label">Motion Graphics</span>
+</a>        <a title="Free Plants 3D Models" class="cat-pill " href="/3d/plants">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/></svg></span>
+          <span class="cat-pill-label">Plants</span>
+</a>        <a title="Free Props &amp; Objects 3D Models" class="cat-pill " href="/3d/props-objects">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73Z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></span>
+          <span class="cat-pill-label">Props &amp; Objects</span>
+</a>        <a title="Free Scenes 3D Models" class="cat-pill " href="/3d/scenes">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></span>
+          <span class="cat-pill-label">Scenes</span>
+</a>        <a title="Free Vehicles 3D Models" class="cat-pill " href="/3d/vehicles">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>
+          <span class="cat-pill-label">Vehicles</span>
+</a>        <a title="Free Weapons 3D Models" class="cat-pill " href="/3d/weapons">
+          <span class="cat-pill-icon w-6 h-6 transition-colors" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" x2="19" y1="19" y2="13"/><line x1="16" x2="20" y1="16" y2="20"/><line x1="19" x2="21" y1="21" y2="19"/></svg></span>
+          <span class="cat-pill-label">Weapons</span>
+</a>    </div>
+  </div>
+</nav>
+
+    <a class="group block bg-plum-500 text-white" data-controller="track" data-track-banner-value="market_announcement" data-action="click-&gt;track#click" href="/market">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center gap-3 text-sm">
+      <span class="shrink-0 text-white/70">News</span>
+      <span class="min-w-0 flex-1 truncate group-hover:underline">
+        <span class="font-semibold">The BlendSwap Market is open.</span>
+        <span class="text-white/80">Premium Blender assets from independent creators.</span>
+      </span>
+    </div>
+</a>
+<nav aria-label="Breadcrumb" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 text-sm text-gray-500">
+  <ol class="flex items-center gap-1.5 flex-wrap">
+      <li class="flex items-center gap-1.5">
+          <a class="hover:text-brand-600 hover:underline" href="/">Home</a>
+          <svg class="w-3.5 h-3.5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>
+      </li>
+      <li class="flex items-center gap-1.5">
+          <a class="hover:text-brand-600 hover:underline" href="/3d">3D Models</a>
+          <svg class="w-3.5 h-3.5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>
+      </li>
+      <li class="flex items-center gap-1.5">
+          <a class="hover:text-brand-600 hover:underline" href="/3d/characters">Characters</a>
+          <svg class="w-3.5 h-3.5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>
+      </li>
+      <li class="flex items-center gap-1.5">
+          <span class="text-gray-700 font-medium" aria-current="page">Very Low Poly Human Basemesh</span>
+      </li>
+  </ol>
+</nav>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://blendswap.com/"},{"@type":"ListItem","position":2,"name":"3D Models","item":"https://blendswap.com/3d"},{"@type":"ListItem","position":3,"name":"Characters","item":"https://blendswap.com/3d/characters"},{"@type":"ListItem","position":4,"name":"Very Low Poly Human Basemesh","item":"https://blendswap.com/blend/6737"}]}
+</script>
+
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_23rem] lg:gap-x-8 lg:items-start lg:grid-rows-[auto_1fr]">
+    <div class="lg:col-start-1">
+    <div
+         data-controller="explicit"
+         
+>
+      <div class="group relative aspect-4/3 rounded-xl overflow-hidden bg-gray-50 flex items-center justify-center mb-4">
+          <img id="gallery-main" alt="Very Low Poly Human Basemesh" data-gallery-target="main" class="w-full h-full object-contain transition-opacity duration-200 blur-2xl scale-110" onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2012/10/blend_55698/tweediez_basemesh_renderpng_big_18a1691e72e890f4186f1d230fab8f46f7be271b.jpg" />
+
+
+
+          <div data-explicit-target="overlay"
+     class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-2 bg-gray-900 px-3 text-center">
+  <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.48 10.48 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.774 3.162 10.066 7.498a10.52 10.52 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88"/>
+  </svg>
+  <p class="text-[11px] font-medium uppercase tracking-wide text-white/60">Explicit content</p>
+  <span role="button" tabindex="0"
+        data-action="click->explicit#reveal keydown.enter->explicit#reveal"
+        class="px-3 py-1 rounded-full bg-white text-xs font-semibold text-gray-900 hover:bg-gray-100 cursor-pointer">
+    Show
+  </span>
+</div>
+
+      </div>
+
+    </div>
+    </div>
+
+    <div class="mt-8 lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+      <div class="card p-6 relative group/card">
+
+        <h1 class="text-xl font-bold text-gray-900 mb-2 pr-10">Very Low Poly Human Basemesh</h1>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="px-2 py-0.5 bg-gray-100 text-gray-600 text-xs font-medium rounded-full">3D Model</span>
+        </div>
+
+        <div class="flex items-start gap-3 mb-6 pb-6 border-b border-gray-100">
+          <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 40px; height: 40px; font-size: 17px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+          <div class="min-w-0">
+            <a class="block text-sm font-semibold text-gray-900 hover:text-brand-600 truncate" href="/profile/25965">tweedie</a>
+            <div class="text-xs text-gray-500 mt-1">Uploaded about 14 years ago</div>
+          </div>
+        </div>
+
+
+        <div class="flex gap-2 mb-6">
+          <a rel="nofollow" class="flex-1 h-12 inline-flex items-center justify-center gap-2 rounded-lg text-base font-semibold transition bg-brand-500 text-white hover:bg-brand-600 cursor-pointer" href="/blend/6737/download">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download
+</a>            <a title="Like" rel="nofollow" data-like-button="guest" class="h-12 min-w-12 px-3.5 rounded-lg inline-flex items-center justify-center gap-1.5 border border-gray-200 text-gray-500 hover:text-red-500 hover:border-red-200 hover:bg-red-50 transition cursor-pointer" href="/register?next=%2Fblend%2F6737">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg><span class="text-xs font-semibold tabular-nums" data-like-count="true">84</span>
+</a>
+        </div>
+
+          <ul class="mb-6 text-sm divide-y divide-gray-100">
+              <li class="flex items-center justify-between gap-3 py-2">
+                <span class="text-gray-700 truncate">Blender 2.6x · Blender Internal</span>
+                <span class="text-xs text-gray-400 tabular-nums shrink-0">
+                  86.1 KB
+                </span>
+              </li>
+          </ul>
+
+        <dl class="space-y-3 text-sm">
+          <div class="flex justify-between" data-downloads-stat>
+            <dt class="text-gray-500">Downloads</dt>
+            <dd class="font-medium text-gray-900">7,390</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-gray-500">Likes</dt>
+            <dd class="font-medium text-gray-900">84</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-gray-500">License</dt>
+            <dd class="font-medium text-gray-900">CC-BY</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-gray-500">Category</dt>
+            <dd><a title="Free Characters 3D Models" class="font-medium text-brand-600 hover:underline" href="/3d/characters">Characters</a></dd>
+          </div>
+        </dl>
+
+      </div>
+    </div>
+
+    <div class="lg:col-start-1">
+        <div class="mt-8 card flex flex-col items-center justify-center p-3 text-center">
+          <span class="text-[10px] uppercase tracking-widest text-gray-400 mb-2">Advertisement</span>
+              <ins class="adsbygoogle block w-full min-h-[280px] md:min-h-[300px]"
+     style="display:block"
+     data-ad-client="ca-pub-3615137607197133"
+     data-ad-slot="8236037028"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+
+        </div>
+
+      <div class="mt-8" >
+        <h2 class="text-lg font-bold text-gray-900 mb-4">Description</h2>
+        <div class="article-body text-gray-700 " data-collapse-target="body">
+          <p>A low-poly (562 verts) humanoid basemesh. It was made to help a friend out who was just starting with Blender to get into animation. Should be useful for sculpting, making a character or for any animation practice!</p>
+
+        </div>
+      </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-1.5" data-asset-tags>
+              <a title="Free Blender base downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/base">base</a>
+              <a title="Free Blender basemesh downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/basemesh">basemesh</a>
+              <a title="Free Blender character downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/characters">character</a>
+              <a title="Free Blender human downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/human">human</a>
+              <a title="Free Blender humanoid downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/human">humanoid</a>
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-400 text-xs font-medium rounded-full">low</span>
+              <a title="Free Blender male downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/male">male</a>
+              <a title="Free Blender man downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/male">man</a>
+              <a title="Free Blender mesh downloads" class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full hover:bg-gray-200 hover:text-gray-900 transition" href="/3d/mesh">mesh</a>
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-400 text-xs font-medium rounded-full">poly</span>
+        </div>
+    </div>
+
+  </div>
+
+    <div id="similar" class="mt-12">
+        <h2 class="text-lg font-bold text-gray-900 mb-6">Similar Assets</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" data-controller="card-source" data-card-source-name-value="similar" data-action="click-&gt;card-source#click">
+          <div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/11322">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Low poly human character / basemesh" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2014/01/image71843/size500_big_12f52ea85c978ec8e5914c426bc6bd50.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Low poly human character / basemesh</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by PigArt</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.6x</span>
+            <span class="tech-tag">Cycles</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          17
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            1,113
+          </span>
+          <span class="ml-auto tech-tag">cc-by</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/19700">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         data-controller="explicit">
+        <img alt="Mike_Freeman human basemesh" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 blur-2xl scale-110" onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2017/05/11/Blend/88341/size500_9e4cf80145e4e5b079f67398c0e43eae.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+        <div data-explicit-target="overlay"
+     class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-2 bg-gray-900 px-3 text-center">
+  <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.48 10.48 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.774 3.162 10.066 7.498a10.52 10.52 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88"/>
+  </svg>
+  <p class="text-[11px] font-medium uppercase tracking-wide text-white/60">Explicit content</p>
+  <span role="button" tabindex="0"
+        data-action="click->explicit#reveal keydown.enter->explicit#reveal"
+        class="px-3 py-1 rounded-full bg-white text-xs font-semibold text-gray-900 hover:bg-gray-100 cursor-pointer">
+    Show
+  </span>
+</div>
+
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Mike_Freeman human basemesh</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by PixelPete</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.7x</span>
+            <span class="tech-tag">Cycles</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          86
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            3,249
+          </span>
+          <span class="ml-auto tech-tag">cc0</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200" data-paid-card="33236">
+  <a class="block" href="/blend/33236">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Earth Human" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2026/9/33236/size500_3ead6dd9.png" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d" data-premium-star>
+        <svg class="w-3.5 h-3.5 text-plum-500" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">Premium · 3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">Premium · 3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Earth Human</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by tinkerlane_studio</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">BLEND</span>
+            <span class="tech-tag">GLTF</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          1
+        </span>
+          <span class="ml-auto text-xs font-semibold text-plum-700" data-price>$19.99</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/25433">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Female Basemesh for sculpting - UPDATED!" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2020/6/18/Blend/25433/size500_Basemesh.png" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Female Basemesh for sculpting - UPDATED!</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by Eliber</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.8x</span>
+            <span class="tech-tag">Eevee</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          201
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            6,610
+          </span>
+          <span class="ml-auto tech-tag">cc-by</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/18374">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="basemesh kid" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2016/09/05/Blend/85873/size500_a2e50e4b905bc7d0139fcb50b73542e5.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">basemesh kid</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by ramdhandwi</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.7x</span>
+            <span class="tech-tag">Blender Internal</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          20
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            1,002
+          </span>
+          <span class="ml-auto tech-tag">cc0</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200" data-paid-card="32693">
+  <a class="block" href="/blend/32693">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Heart of Gold – Realistic Human Heart" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2026/9/32693/size500_60b8b627.png" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d" data-premium-star>
+        <svg class="w-3.5 h-3.5 text-plum-500" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">Premium · 3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">Premium · 3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Heart of Gold – Realistic Human Heart</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by tinkerlane_studio</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">BLEND</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          1
+        </span>
+          <span class="ml-auto text-xs font-semibold text-plum-700" data-price>$19.99</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/21626">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         data-controller="explicit">
+        <img alt="Human Male Base Mesh with armature" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 blur-2xl scale-110" onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2018/06/04/Blend/91879/size500_4bd250952474c07602df1af487342e85.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+        <div data-explicit-target="overlay"
+     class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-2 bg-gray-900 px-3 text-center">
+  <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.48 10.48 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.774 3.162 10.066 7.498a10.52 10.52 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88"/>
+  </svg>
+  <p class="text-[11px] font-medium uppercase tracking-wide text-white/60">Explicit content</p>
+  <span role="button" tabindex="0"
+        data-action="click->explicit#reveal keydown.enter->explicit#reveal"
+        class="px-3 py-1 rounded-full bg-white text-xs font-semibold text-gray-900 hover:bg-gray-100 cursor-pointer">
+    Show
+  </span>
+</div>
+
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Human Male Base Mesh with armature</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by nashnir</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.7x</span>
+            <span class="tech-tag">Cycles</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          117
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            11,320
+          </span>
+          <span class="ml-auto tech-tag">cc0</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/11604">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Human Basic Shapes- male and female basemesh" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2014/01/image72307/size500_big_7a3301d954024599e787d3eda8deab4b.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Human Basic Shapes- male and female basemesh</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by Josephbburg</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.6x</span>
+            <span class="tech-tag">Blender Internal</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          24
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            956
+          </span>
+          <span class="ml-auto tech-tag">cc-by</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200" data-paid-card="32696">
+  <a class="block" href="/blend/32696">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="South Asian Female Character Base Mesh" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2026/9/32696/size500_991b85a4.png" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d" data-premium-star>
+        <svg class="w-3.5 h-3.5 text-plum-500" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">Premium · 3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">Premium · 3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">South Asian Female Character Base Mesh</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by tinkerlane_studio</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">BLEND</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          0
+        </span>
+          <span class="ml-auto text-xs font-semibold text-plum-700" data-price>$9.99</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/11262">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Hand basemesh" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2013/12/image71718/size500_big_45fcb8acb7ca538f0920742f02304b59.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Hand basemesh</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by monatsend</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.6x</span>
+            <span class="tech-tag">Blender Internal</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          52
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            1,380
+          </span>
+          <span class="ml-auto tech-tag">cc0</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/4105">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         data-controller="explicit">
+        <img alt="Base Mesh Human Male" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 blur-2xl scale-110" onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2011/12/blend_23122/size500_hammerh5_newprewimage_big_1e9ce4a99fb7cebbc44d3ef054fea6a736bc39b7.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+        <div data-explicit-target="overlay"
+     class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-2 bg-gray-900 px-3 text-center">
+  <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.48 10.48 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.774 3.162 10.066 7.498a10.52 10.52 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88"/>
+  </svg>
+  <p class="text-[11px] font-medium uppercase tracking-wide text-white/60">Explicit content</p>
+  <span role="button" tabindex="0"
+        data-action="click->explicit#reveal keydown.enter->explicit#reveal"
+        class="px-3 py-1 rounded-full bg-white text-xs font-semibold text-gray-900 hover:bg-gray-100 cursor-pointer">
+    Show
+  </span>
+</div>
+
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Base Mesh Human Male</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by OscarLeif</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.6x</span>
+            <span class="tech-tag">Blender Internal</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          14
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            1,345
+          </span>
+          <span class="ml-auto tech-tag">cc-by</span>
+      </div>
+    </div>
+</a></div>
+<div class="card card-hover group transition-all duration-200" data-paid-card="33651">
+  <a class="block" href="/blend/33651">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Rigged Realistic Man 001" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2026/10/33651/size500_1dd28126.png" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d" data-premium-star>
+        <svg class="w-3.5 h-3.5 text-plum-500" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">Premium · 3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">Premium · 3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Rigged Realistic Man 001</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by tinkerlane_studio</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">BLEND</span>
+            <span class="tech-tag">GLTF</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          1
+        </span>
+          <span class="ml-auto text-xs font-semibold text-plum-700" data-price>$14.99</span>
+      </div>
+    </div>
+</a></div>
+
+        </div>
+      </div>
+
+
+  <div class="lg:grid lg:grid-cols-3 lg:gap-8 lg:items-start mt-12">
+    <div class="lg:col-span-2">
+    
+    <div id="comments">
+        <h2 class="text-lg font-bold text-gray-900 mb-6" data-comments-heading="comments">Comments (55)</h2>
+
+          <div class="space-y-6">
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(8deg, #f56c1e 0%, #166534 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for afsanakhan">A</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/2130001">afsanakhan</a>
+      
+      <span class="text-xs text-gray-400">over 1 year ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">me hu khalnayak iss duniya ka hu or duniya kadmome hain</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(8deg, #f56c1e 0%, #166534 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for afsanakhan">A</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/2130001">afsanakhan</a>
+      
+      <span class="text-xs text-gray-400">over 1 year ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">me hu khalnayak iss duniya ka hu or duniya kadmome hain
+www.google.com</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(287deg, #f56c1e 0%, #9d174d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for DonB_1449712">D</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/1449712">DonB_1449712</a>
+      
+      <span class="text-xs text-gray-400">about 2 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Bueno hombre</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(164deg, #f56c1e 0%, #9d174d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for spidee">S</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/1306612">spidee</a>
+      
+      <span class="text-xs text-gray-400">almost 6 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">thanks..man</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(12deg, #f56c1e 0%, #1e3a8a 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for Mikmogus">M</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/941651">Mikmogus</a>
+      
+      <span class="text-xs text-gray-400">about 6 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Idk if you still check in here but thank you for making this available. I used your model in a project of mine to show scale: https://www.deviantart.com/mikmogus/art/Il-Duce-Italian-super-heavy-tank-1-0-856612267
+
+I credited and linked back to you. Much appreciated.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(223deg, #15803d 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for viscuso.orazio">V</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/1068894">viscuso.orazio</a>
+      
+      <span class="text-xs text-gray-400">over 6 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Grazie per il modello che userò per imparare a riggare.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(22deg, #334155 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for SrDoggo">S</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/1037301">SrDoggo</a>
+      
+      <span class="text-xs text-gray-400">over 7 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Hey this is amazing do you mind if i subdivide it and then use it for animation?
+I WILL CREDIT YOU
+
+But Thanks a million
+;)</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(99deg, #115e59 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for metridia">M</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/956410">metridia</a>
+      
+      <span class="text-xs text-gray-400">almost 8 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thank you so much for this model! It&#39;s perfect for some architectural plans I&#39;m designing.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(199deg, #1e3a8a 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for Altair3zio">A</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/412494">Altair3zio</a>
+      
+      <span class="text-xs text-gray-400">over 8 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Nice, that&#39;s so awesome</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(49deg, #4338ca 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for jilllin">J</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/887536">jilllin</a>
+      
+      <span class="text-xs text-gray-400">over 8 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">good</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(32deg, #f56c1e 0%, #9d174d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for Panda120">P</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/384879">Panda120</a>
+      
+      <span class="text-xs text-gray-400">over 8 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thanks for the model man! I&#39;m using it to storyboard somethings, having a model like that is pretty useful!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(46deg, #f56c1e 0%, #15803d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for vietphan90">V</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/871690">vietphan90</a>
+      
+      <span class="text-xs text-gray-400">over 8 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">thanks!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(12deg, #1e3a8a 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for XenoGuy12O">X</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/848821">XenoGuy12O</a>
+      
+      <span class="text-xs text-gray-400">over 8 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Nice! I&#39;m new to this and just joined Blend Swap. I&#39;ll be sure to credit you :)</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(334deg, #115e59 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for ToyoEmpire">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/559532">ToyoEmpire</a>
+      
+      <span class="text-xs text-gray-400">about 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">hey great low poly human !, i want to add your modeling as my main character base for game, i will credits you in my game, thanks for the model</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(7deg, #6b21a8 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for epicwill98">E</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/767161">epicwill98</a>
+      
+      <span class="text-xs text-gray-400">about 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">thanks</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(92deg, #f56c1e 0%, #3f6212 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for endlessfun2">E</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/762444">endlessfun2</a>
+      
+      <span class="text-xs text-gray-400">about 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Is this rigged?</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(84deg, #f56c1e 0%, #166534 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for EthusAnimations">E</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/729726">EthusAnimations</a>
+      
+      <span class="text-xs text-gray-400">over 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Tweedie. I want to use your mesh in an animation. The animation would give you credit for your model and I would not be making any money off of it. The animation is a fan animation for a game called &quot;A dark room&quot; I thought it would be a fun way of saying &quot;thank you for the game&quot; Is this ok with you?</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(334deg, #f56c1e 0%, #166534 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for tescomakesmewet">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/758905">tescomakesmewet</a>
+      
+      <span class="text-xs text-gray-400">over 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">can you please add a texture map so its mapped out already so you have like the head the torso, legs etc</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(214deg, #334155 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for Sam54123">S</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/496566">Sam54123</a>
+      
+      <span class="text-xs text-gray-400">over 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">How am I supposed to give credit for animation practice?</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(61deg, #b91c1c 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for Grostic403">G</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/381310">Grostic403</a>
+      
+      <span class="text-xs text-gray-400">over 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">nope thisll work. Im trying to make some Halo like armour for a game and a i need a person i can&#39;t shape the armour around. thanks</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(50deg, #b91c1c 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for marthana80">M</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/359814">marthana80</a>
+      
+      <span class="text-xs text-gray-400">over 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">thanksss</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(248deg, #f56c1e 0%, #0e7490 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for hundreds">H</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/493533">hundreds</a>
+      
+      <span class="text-xs text-gray-400">over 9 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Hi i used your character in my portfolio, i linked the Blendswap page and credited you. Is it ok if i keep it or do i have to take it down?
+
+https://sites.google.com/view/portfolio4/renders</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(49deg, #b91c1c 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for AliceMae">A</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/482416">AliceMae</a>
+      
+      <span class="text-xs text-gray-400">over 10 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Going to fix this up a bit thanks
+
+Will give credit</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(281deg, #7e22ce 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for CLAROMACHOCO">C</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/584767">CLAROMACHOCO</a>
+      
+      <span class="text-xs text-gray-400">over 10 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">HAHAHA
+SO CUTE
+SO COOL
+MY G, I WISH YOU CAN DO MOE OF THIS</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(325deg, #3f6212 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for NetYarozeDeveloper">N</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/577673">NetYarozeDeveloper</a>
+      
+      <span class="text-xs text-gray-400">over 10 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">I will be using this model as a base for many different characters in the WIP demo of &quot;Net Yaroze: City Vigilante&quot;. The game is expected to have PS1/PS2 graphics, so this&#39;ll do.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(24deg, #f56c1e 0%, #9d174d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for dreamer9blendswap">D</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/247952">dreamer9blendswap</a>
+      
+      <span class="text-xs text-gray-400">over 11 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">awesome! I&#39;m using it for some size reference work I&#39;m doing. Works great! Thanks!!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(167deg, #4c1d95 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for tomacpace">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/184266">tomacpace</a>
+      
+      <span class="text-xs text-gray-400">over 11 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thanks, using this as-is with ultra basic texture in a @torontogamejam (twitter), this weekend.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(167deg, #1e293b 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for InNoctem">I</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/330008">InNoctem</a>
+      
+      <span class="text-xs text-gray-400">almost 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Awesome model</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(9deg, #f56c1e 0%, #334155 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for tag123">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/198148">tag123</a>
+      
+      <span class="text-xs text-gray-400">almost 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">really awsm ...!!!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(54deg, #f56c1e 0%, #be185d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for JChaseFilms">J</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/264975">JChaseFilms</a>
+      
+      <span class="text-xs text-gray-400">about 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Great model! I am working on a CG suit-pants piece of armor to overlay onto real footage, and needed a human model to shape the pants from, thanks for the quick guide!!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(102deg, #9d174d 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for TheMiniMiner">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/279623">TheMiniMiner</a>
+      
+      <span class="text-xs text-gray-400">about 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Awesome model dude this will be great for my remake of Assassin&#39;s Creed (my remake is not public just for me) Just saying any way thanks.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(265deg, #f56c1e 0%, #166534 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for TyroSmith">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/214902">TyroSmith</a>
+      
+      <span class="text-xs text-gray-400">over 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Awesome! Can I use this in a game?</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+        <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+      <span class="text-xs text-gray-400">over 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Sorry I haven&#39;t been replying guys! I&#39;ve been inactive for a while, but thanks for all the kind comments! :) Feel free to use it in whatever you want providing you give me some credit somewhere.
+I&#39;ll try and upload some more stuff soon!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(43deg, #155e75 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for leoCarisma">L</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/232254">leoCarisma</a>
+      
+      <span class="text-xs text-gray-400">over 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">thanks your model...</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(146deg, #f56c1e 0%, #115e59 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for peterpap1193">P</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/217141">peterpap1193</a>
+      
+      <span class="text-xs text-gray-400">over 12 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thanks for the model :) I&#39;m going to practice animation in blender and later implementing it to unity3D.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(166deg, #be185d 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for sonoide">S</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/32148">sonoide</a>
+      
+      <span class="text-xs text-gray-400">about 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">gracias!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(146deg, #f56c1e 0%, #1e3a8a 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for cOrRoSiVe">C</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/171730">cOrRoSiVe</a>
+      
+      <span class="text-xs text-gray-400">about 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">im going to use this to help me make my own body in a game thx</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(359deg, #be185d 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for s1n86d">S</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/162191">s1n86d</a>
+      
+      <span class="text-xs text-gray-400">about 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thanks excellent</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(108deg, #713f12 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for engine9">E</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/104018">engine9</a>
+      
+      <span class="text-xs text-gray-400">about 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thanx!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(320deg, #f56c1e 0%, #155e75 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for InsaneXade">I</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/10721">InsaneXade</a>
+      
+      <span class="text-xs text-gray-400">about 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Nice looking basic base, I am using it to help me visualize a scene in my book. I matched it up to the low poly horse mesh and turned it into a centaur, because I have one in that scene. You&#39;d be surprised at how well they matched up. I&#39;ll be using the unaltered version too for the other statues and a few &quot;ka-girled&quot; versions once I rig and clean him up a bit. (a squished head?) Anyhow, I&#39;ll post a link on my deviant art http://insanexade.deviantart.com/</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(206deg, #f56c1e 0%, #334155 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for alvarocaceres">A</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/161897">alvarocaceres</a>
+      
+      <span class="text-xs text-gray-400">about 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">I was about to use it in a game where screen is black and only audio is used... can I make a reference to it in a &quot;readme&quot; file or in the &quot;audio credits&quot;? Thanks indeed</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(45deg, #f56c1e 0%, #b91c1c 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for MTBGameProductions">M</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/135759">MTBGameProductions</a>
+      
+      <span class="text-xs text-gray-400">over 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Awesome! Thanks.</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(34deg, #f56c1e 0%, #9d174d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for DNP">D</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/53700">DNP</a>
+      
+      <span class="text-xs text-gray-400">over 13 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Great mesh!</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(298deg, #5b21b6 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for rapdorian">R</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/77329">rapdorian</a>
+      
+      <span class="text-xs text-gray-400">almost 14 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Nice looking forward to where that game goes</p>
+
+
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(214deg, #b91c1c 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for qwerty12345">Q</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/75752">qwerty12345</a>
+      
+      <span class="text-xs text-gray-400">about 14 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thanks for the really good model, I will use in my game but I will mention you in the credits. You are a great artist keep it up, sorry my english I am Brazilian and I used Google Translate</p>
+
+
+      <div class="mt-4 pl-4 border-l-2 border-gray-100 space-y-4">
+          <div class="flex gap-3">
+            <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 28px; height: 28px; font-size: 12px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+                <span class="text-xs text-gray-400">about 14 years ago</span>
+              </div>
+              <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thank you very much! I am glad you have found it useful! :D
+And don&#39;t worry - Google Translate seems to have worked! Your english is fine! :)</p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 28px; height: 28px; font-size: 12px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+                <span class="text-xs text-gray-400">about 14 years ago</span>
+              </div>
+              <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Oh! Once your game is done, please post a video about it here! I would love to see the results  :D</p>
+            </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(177deg, #5b21b6 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for ebaychatter">E</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/70701">ebaychatter</a>
+      
+      <span class="text-xs text-gray-400">about 14 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">cool, i am practing rigging with your model</p>
+
+
+      <div class="mt-4 pl-4 border-l-2 border-gray-100 space-y-4">
+          <div class="flex gap-3">
+            <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 28px; height: 28px; font-size: 12px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+                <span class="text-xs text-gray-400">about 14 years ago</span>
+              </div>
+              <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Cool! Glad to hear it! :D Be sure to post your results! :)</p>
+            </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(27deg, #334155 0%, #f56c1e 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for JMaines">J</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/823">JMaines</a>
+      
+      <span class="text-xs text-gray-400">about 14 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Everything looks to be in order except the arms and heads.  You should work on the arm shape a little more, and the hands should be less detailed considering it is supposed to be very low poly.  I think the thumb could also use an extra joint, though.  Another method which I use often is to make the hands simple boxes for fists and never rig the fingers.</p>
+
+
+      <div class="mt-4 pl-4 border-l-2 border-gray-100 space-y-4">
+          <div class="flex gap-3">
+            <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 28px; height: 28px; font-size: 12px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+                <span class="text-xs text-gray-400">about 14 years ago</span>
+              </div>
+              <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Thank you for the suggestions! Yes, I completely agree about the arms, they&#39;re a bit too straight, and probably do need some more shape. However the sole reason I made this was for a friend to practice some basic animation, so it wasn&#39;t at the front of my mind :P And the hands have that many loops because they needed to be able to open and clench, so they needed a couple of extra joints :) however I&#39;d agree that the thumb may need and extra one too. What do you think I should change with the head?</p>
+            </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+              <div class="flex gap-3">
+  <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(210deg, #f56c1e 0%, #be185d 100%); width: 32px; height: 32px; font-size: 13px; line-height: 1;" aria-label="Avatar for gregzaal">G</div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-center gap-2 flex-wrap">
+      <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/589">gregzaal</a>
+      
+      <span class="text-xs text-gray-400">about 14 years ago</span>
+    </div>
+    <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">For rigging purposes its a very very bad idea to have the hands rotated like that</p>
+
+
+      <div class="mt-4 pl-4 border-l-2 border-gray-100 space-y-4">
+          <div class="flex gap-3">
+            <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 28px; height: 28px; font-size: 12px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+                <span class="text-xs text-gray-400">about 14 years ago</span>
+              </div>
+              <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Would you suggest it is better to have them hang straight down by the sides then, or up in the &#39;T&#39; shape?</p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div class="rounded-full inline-flex items-center justify-center shrink-0 select-none object-cover overflow-hidden text-white font-semibold" style="background: linear-gradient(193deg, #f56c1e 0%, #4c1d95 100%); width: 28px; height: 28px; font-size: 12px; line-height: 1;" aria-label="Avatar for tweedie">T</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <a class="text-sm font-semibold text-gray-900 hover:text-brand-600" href="/profile/25965">tweedie</a>
+                  <span class="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-brand-500 text-white">
+    <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.449a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.37-2.449a1 1 0 00-1.175 0l-3.37 2.449c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/>
+    </svg>
+    Creator
+  </span>
+
+                <span class="text-xs text-gray-400">about 14 years ago</span>
+              </div>
+              <p class="text-sm text-gray-700 mt-1" style="overflow-wrap: anywhere; word-break: break-word;">Updated the blend so that they aren&#39;t twisted and simply hang :)</p>
+            </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+          </div>
+
+          <p class="mt-6 text-sm text-gray-500"><a class="text-brand-600 font-medium" href="/login">Sign in</a> to leave a comment.</p>
+      </div>
+    </div>
+
+    <div class="mt-8 lg:mt-0 space-y-6">
+      
+
+          <div data-more-by>
+            <h3 class="text-sm font-semibold text-gray-900 mb-3">More by tweedie</h3>
+            <div class="grid grid-cols-2 gap-3" data-controller="card-source" data-card-source-name-value="more_by_author" data-action="click-&gt;card-source#click">
+              <div class="card card-hover group transition-all duration-200">
+  <a class="block" href="/blend/6112">
+    <div class="relative aspect-[4/3] bg-gray-100 rounded-t-lg overflow-hidden"
+         >
+        <img alt="Minecraft Pickaxe" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 " onerror="this.style.display=&#39;none&#39;" src="https://img.blendswap.com/archive/images/2012/07/blend_50497/size500_tweediez_render_square_big_f3c06463dd86ed6528b439db3b848b0b05e8d3f6.jpg" />
+      <span class="group/type absolute top-2 left-2 z-10 inline-flex h-6 items-center gap-1 rounded-full bg-white/90 px-1.5 text-gray-700 shadow-sm" data-type-badge="model_3d">
+        
+        <span class="inline-flex h-3.5 w-3.5 [&>svg]:h-3.5 [&>svg]:w-3.5" aria-hidden="true"><svg class="w-full h-full" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="13" height="13" x="3" y="8" rx="1"/><path d="M3.5 8.5 8.5 3H21v13l-5 5"/><path d="m16 8 5-5"/></svg></span>
+        <span class="sr-only">3D Model</span>
+        <span class="pointer-events-none absolute left-0 top-full mt-1 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-[11px] font-medium text-white opacity-0 shadow transition-opacity group-hover/type:opacity-100" aria-hidden="true">3D Model</span>
+      </span>
+      <div class="thumb-overlay">
+        <span class="text-white text-xs font-semibold tracking-wide uppercase">View Details</span>
+      </div>
+    </div>
+    <div class="p-3">
+      <h3 class="text-sm font-semibold text-gray-900 truncate">Minecraft Pickaxe</h3>
+      <p class="text-xs text-gray-500 mt-0.5">by tweedie</p>
+        <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+            <span class="tech-tag">B2.6x</span>
+            <span class="tech-tag">Blender Internal</span>
+        </div>
+      <div class="flex items-center gap-3 mt-2 font-mono text-[11px] text-gray-400">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/></svg>
+          2
+        </span>
+          <span class="inline-flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            272
+          </span>
+          <span class="ml-auto tech-tag">cc-by</span>
+      </div>
+    </div>
+</a></div>
+
+            </div>
+          </div>
+    </div>
+  </div>
+</div>
+
+    </main>
+
+    <footer class="bg-gray-50 border-t border-gray-200 mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="col-span-2 md:col-span-1">
+            <div class="flex items-center gap-2">
+              <img class="h-6 w-6" alt="BlendSwap logo" src="/assets/logo-roundel-2cad3e78.svg" />
+              <span class="text-lg font-bold text-gray-900">BlendSwap</span>
+            </div>
+            <p class="mt-2 text-sm text-gray-500">The community hub for free Blender 3D assets.</p>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold text-gray-900 mb-3">Browse</h3>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li><a class="hover:text-brand-600" href="/3d">3D Models</a></li>
+              <li><a class="hover:text-brand-600" href="/materials">Materials &amp; Textures</a></li>
+              <li><a class="hover:text-brand-600" href="/tools">Tools &amp; Addons</a></li>
+              <li><a class="hover:text-brand-600" href="/market">The BlendSwap Market</a></li>
+              <li><a class="hover:text-brand-600" href="/collections">Collections</a></li>
+              <li><a class="hover:text-brand-600" href="/staff_picks">Staff Picks</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold text-gray-900 mb-3">Create</h3>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li>
+                <a class="inline-flex items-center rounded-full bg-gray-900 px-2 py-0.5 text-xs font-medium text-white hover:bg-gray-800 transition" href="/3d-mcp-api">
+                  Blender MCP &amp; API
+</a>              </li>
+              <li><a class="hover:text-brand-600" href="/render-farm">Blender Render Farm</a></li>
+              <li><a class="hover:text-brand-600" href="/studio/retopo">Blender Retopology</a></li>
+              <li><a class="hover:text-brand-600" href="/convert">Convert 3D Files</a></li>
+              <li><a class="hover:text-brand-600" href="/convert/blend-to-obj">Blend to OBJ</a></li>
+              <li><a class="hover:text-brand-600" href="/convert/blend-to-stl">Blend to STL</a></li>
+              <li><a class="hover:text-brand-600" href="/studio">Studio</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold text-gray-900 mb-3">BlendSwap</h3>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li>
+                <a class="inline-flex items-center rounded-full bg-brand-500 px-2 py-0.5 text-xs font-medium text-white hover:bg-brand-600 transition" href="/sell">Sell on BlendSwap</a>
+              </li>
+              <li><a class="hover:text-brand-600" href="/plans">Plans</a></li>
+              <li><a class="hover:text-brand-600" href="/contributors">Top Contributors</a></li>
+              <li><a class="hover:text-brand-600" href="/news">News</a></li>
+              <li><a class="hover:text-brand-600" href="/about">About</a></li>
+              <li><a class="hover:text-brand-600" href="/contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-8 border-t border-gray-200 flex flex-col items-center justify-between gap-3 text-sm text-gray-400 sm:flex-row">
+          <span>&copy; 2026 BlendSwap. All rights reserved.</span>
+          <span class="flex items-center gap-5">
+            <a class="hover:text-brand-600" href="/terms">Terms</a>
+            <a class="hover:text-brand-600" href="/terms/buyers">Buyer Terms</a>
+            <a class="hover:text-brand-600" href="/terms/contributors">Contributor Agreement</a>
+            <a class="hover:text-brand-600" href="/privacy">Privacy</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <turbo-frame id="modal"></turbo-frame>
+    
+      <script id="meta-tracking-config" type="application/json">{"pixelId":"1982479132469385","safePage":false,"events":[]}</script>
+
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a627022b8f7ecc01',t:'MTc5NjAxMTg5MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a627022b8f7ecc01',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"33520369dc784e8baeecf8b0a04ef99d","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

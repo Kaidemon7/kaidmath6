@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/favicon/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+<link rel="manifest" href="/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<title>DOTGEARS | Mobile Arcade Developer</title>
+<meta name="description" content="\ Simply fun /">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="https://dotgears.com/">
+<link rel="alternate" hreflang="vi" href="https://dotgears.vn/">
+<style>:root{--font-family-sans: system-ui, -apple-system, 'Segoe UI', 'Roboto', Ubuntu, Cantarell, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';--font-family-serif: Georgia, 'Times New Roman', serif;--font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;--font-family-cursive: cursive;--body-width: 48rem;--typescale-body: 1.0;--typescale-heading: 1.0;--spacing-heading: 1rem;--space-ratio: 1.2;--space-base: 1;--space-base-px: 12px;--space-base-em: 1em;--space-base-rem: 1rem;--spacescale0: 1;--spacescale1: var(--space-ratio);--spacescale2: calc(var(--space-ratio) * var(--spacescale1));--spacescale3: calc(var(--space-ratio) * var(--spacescale2));--spacescale4: calc(var(--space-ratio) * var(--spacescale3));--spacescale5: calc(var(--space-ratio) * var(--spacescale4));--spacescale6: calc(var(--space-ratio) * var(--spacescale5));--spacescale7: calc(var(--space-ratio) * var(--spacescale6));--space-base: var(--space-base-rem);--space-half: calc(var(--space-base-rem) * 0.125);--space-quarter: calc(var(--space-base-rem) * 0.025);--space-double: calc(var(--space-base-rem) * 0.25);--font-family: var(--font-family-sans);--font-family-headings: var(--font-family-sans);--font-size: 12px;--font-size-small: 90%;--font-size-smaller: 80%;--font-size-smallest: 60%;--font-size-large: 100%;--font-size-larger: 110%;--line-height: 1.5;--line-height-heading: 1.25;--border-width: 1px;--border-width-alt: 3px;--border-radius: 0.3rem;--border-radius-high: 0.7rem;--border-radius-round: 100%;--image-width-max: 1200px;--color-black: #000000;--color-white: #ffffff;--background-color-accent: var(--color-accent);--border-color: var(--background-color-highlight);--border-color-highlight: var(--color-primary);--text-color-link: var(--color-primary);--text-color-link-visited: var(--text-color-link);--text-color-link-hover: var(--color-secondary);--text-color-link-active: var(--text-color-link-hover);--form-button-text-color: var(--background-color-alt);--form-button-background-color: var(--color-primary);--opacity-no: 1;--opacity-low: 0.9;--opacity-lower: 0.75;--opacity-lowest: 0.6;--transition-duration: 0.4s}@media (prefers-color-scheme: dark){img,video{opacity:var(--opacity-low)}}@media (prefers-reduced-motion: reduce){body{scroll-behavior:auto}*{-webkit-animation:none !important;animation:none !important;transition:none !important}}:root{--color-primary: #5dca03;--color-secondary: #2563eb;--color-accent: #fb923c;--background-color: #ffffff;--background-color-alt: #f4f4f5;--background-color-highlight: #e4e4e7;--text-color: #3f3f46;--text-color-alt: #52525b}*,::before,::after{box-sizing:border-box}html{margin:0;padding:0;height:100%}body{color:var(--text-color);background:var(--background-color);font-family:var(--font-family);font-size:calc(var(--font-size) * var(--typescale-body));line-height:var(--line-height);display:flex;min-height:100vh;flex-direction:column;flex:1;margin:0 auto;padding:0 var(--space-half);max-width:320px;height:100%;overflow-x:hidden;word-break:break-word;overflow-wrap:break-word;transition:background 500ms ease-in-out, color 200ms ease}h1,h2,h3,h4,h5,h6{font-family:var(--font-family-headings);line-height:var(--line-height-heading)}h1{font-size:calc(var(--font-size) * var(--typescale-heading) * var(--typescale-heading) * var(--typescale-heading) * var(--typescale-heading));margin-top:calc(var(--line-height) * var(--spacing-heading))}h2{font-size:calc(var(--font-size) * var(--typescale-heading) * var(--typescale-heading) * var(--typescale-heading));margin-top:calc(var(--line-height) * var(--spacing-heading))}h3{font-size:calc(var(--font-size) * var(--typescale-heading) * var(--typescale-heading));margin-top:calc(var(--line-height) * var(--spacing-heading))}h4{font-size:calc(var(--font-size) * var(--typescale-heading));margin-top:calc(var(--line-height) * var(--spacing-heading))}h5{font-size:var(--font-size);margin-top:calc(var(--line-height) * var(--spacing-heading))}h6{font-size:calc(var(--font-size) / var(--typescale-heading));margin-top:calc(var(--line-height) * var(--spacing-heading))}small{font-size:var(--font-size-small)}a,a:visited{color:var(--text-color-link);text-decoration:none}a:hover,a:active{color:var(--text-color-link-hover);text-decoration:underline}blockquote{margin:var(--space-double) var(--space-base);padding:var(--space-half) var(--space-base) var(--space-half) var(--space-double);overflow:auto;opacity:var(--opacity-low);background:var(--background-color-alt);border-radius:var(--border-radius);border:var(--border-width) solid var(--background-color-alt)}blockquote p{border-radius:var(--border-radius)}cite{font-size:var(--font-size-smallest);font-style:normal}code,pre,pre span,kbd,samp{font-family:var(--font-family-monospace);font-size:var(--font-size-small);color:var(--text-color-alt);-webkit-box-decoration-break:clone;box-decoration-break:clone}kbd{color:var(--text-color-alt);border:var(--border-width) solid var(--text-color-alt);border-bottom:var(--border-width-alt) solid var(--text-color-alt);border-radius:var(--border-radius-high);padding:calc(0.5 * var(--space-quarter)) var(--space-half)}pre{margin:var(--space-base) 0;padding:var(--space-base) var(--space-double);max-width:100%;tab-size:2;background:var(--background-color-alt);border-radius:var(--border-radius);border:var(--border-width) solid var(--background-color-alt);border-left:var(--border-width-alt) solid var(--border-color-highlight)}pre code{background:none;margin:0;padding:0;tab-size:2}code{max-width:100%;white-space:pre-wrap;padding:var(--space-quarter) var(--space-half);background:var(--background-color-alt);border-radius:var(--border-radius)}abbr{cursor:help}details{padding:var(--space-half) var(--space-base);background:var(--background-color-accent);border:1px solid var(--border-color);border-radius:var(--border-radius);margin-bottom:var(--space-base)}summary{cursor:pointer;font-weight:bold}details[open]{padding-bottom:var(--space-half)}details[open] summary{margin-bottom:var(--space-half)}details[open]>*:last-child{margin-bottom:0}hr{display:block;position:relative;width:100%;height:1px;margin:var(--space-base) auto;background-size:contain;background:var(--border-color);border:0 none}mark{padding:calc(0.5 * var(--space-quarter)) var(--space-quarter);border-radius:var(--border-radius);background:var(--background-color-accent);-webkit-box-decoration-break:clone;box-decoration-break:clone}img{display:inline-block;max-width:100%;height:auto;border-radius:var(--border-radius)}main img,main video{max-width:100%;height:auto;border-radius:var(--border-radius)}figure{padding:0;margin:var(--space-base) 0;background:var(--background-color-alt);border-radius:var(--border-radius)}figure img{display:block;width:100%;height:auto}figcaption{opacity:var(--opacity-low);margin:0;padding:var(--space-half);font-family:var(--font-family-sans);font-size:var(--font-size-smaller);text-align:center;background:var(--background-color-alt);border-radius:var(--border-radius);border-bottom:1px solid var(--border-color)}audio{width:100%;margin:var(--space-base) 0}table{margin:var(--space-base) 0;border-collapse:collapse;width:100%}td,th{text-align:left}th{font-weight:bold}table caption{font-weight:bold;margin-bottom:var(--space-half)}main{flex:1}header.header,footer.footer{padding:var(--space-base) 0;font-family:var(--font-family-sans)}header.header{text-align:center;margin-bottom:var(--space-base);border-bottom:var(--border-width) solid var(--border-color)}header.header h2{padding:0;margin:var(--space-half) 0;font-family:var(--font-family-sans);font-size:calc(var(--font-size) * var(--typescale-heading));font-weight:400}footer.footer{margin-top:var(--space-double);border-top:var(--border-width) solid var(--border-color);font-size:var(--font-size-small)}nav.lang-switch{margin:var(--space-base) 0 0;padding:0;font-family:var(--font-family-sans);font-size:var(--font-size-smaller);text-transform:uppercase}nav.lang-switch :is(a, strong){margin:0 calc(var(--space-base) / 2)}nav.lang-switch a:hover,nav.lang-switch a:active{text-decoration:none;border-bottom:2px solid var(--text-color-link-hover)}blockquote{margin-left:calc(-1 * var(--space-double));margin-right:calc(-1 * var(--space-double))}@media (min-width: 1024px){.content-medium{margin-left:calc(-1 * var(--space-double));margin-right:calc(-1 * var(--space-double))}img.small{max-width:50%;height:auto}}.page_title{text-align:left}.page_title h1{font-size:large}.game_header{display:flow-root;margin-top:10px}.game_header h1{font-weight:bold;color:var(--color-primary)}.game_header span{font-style:italic}.game_header img{float:left;width:80px;height:80px;border-radius:32px;margin-top:2px;margin-bottom:5px;margin-right:5px;padding:5px}.game_content{margin:30px 10px 10px 10px}.game_content h1{font-size:large;color:var(--color-primary)}.game_content h2{font-size:medium}.game_content_center{text-align:center}.game_content img{display:inline-block;width:auto;margin-left:auto;margin-right:auto;margin-top:20px}.products-list :is(ul, ol){margin:0;padding:0}.products-list :is(ul, ol) li{display:flow-root;padding:0 0 20px 0;list-style:none}.products-list :is(ul, ol) a{font-weight:bold}.products-list :is(ul, ol) p{margin:0}.products-list :is(ul, ol) img{float:left;width:80px;height:80px;border-radius:32px;margin-top:-2px;margin-bottom:5px;margin-right:5px;padding:5px}.items-list :is(h1, h2, h3, h4, h5, h6){display:inline-block;margin:var(--space-base) var(--space-double) 0;padding:var(--space-quarter);color:var(--text-color-alt);font-size:calc(var(--font-size) * var(--typescale-heading))}.items-list :is(ul, ol){margin:0 0 var(--space-base) 0;padding:0;background:var(--background-color);border:1px solid var(--border-color);border-radius:var(--border-radius)}.items-list :is(ul, ol) li{list-style:none;padding:calc(1.5 * var(--space-quarter)) var(--space-double);border-bottom:1px solid var(--border-color)}.items-list :is(ul, ol) li:first-child{border-top-left-radius:var(--border-radius);border-top-right-radius:var(--border-radius)}.items-list :is(ul, ol) li:last-child{border-bottom-left-radius:var(--border-radius);border-bottom-right-radius:var(--border-radius);border:0 none}.items-list :is(ul, ol) li:nth-child(even){background:var(--background-color-alt)}.items-list :is(ul, ol) time{margin:0;padding:0 var(--space-quarter);white-space:nowrap;font-family:var(--font-family-monospace);font-size:var(--font-size-smallest);color:var(--text-color-alt)}.post-meta,.post-nav{display:flex;justify-content:space-between;margin:0;padding:var(--space-half) var(--space-base);background:var(--background-color-alt);border-radius:var(--border-radius);font-family:var(--font-family-sans);font-size:var(--font-size-smallest);text-transform:uppercase;opacity:var(--opacity-low)}.post-nav a{padding:var(--space-half);text-decoration:none}.cookie-notice{position:fixed;left:50%;bottom:calc(var(--space-base) / 2);z-index:10;transform:translateX(-50%);display:flex;align-items:center;gap:calc(var(--space-base) / 2);width:calc(100% - var(--space-base));max-width:var(--body-width);padding:calc(var(--space-base) / 2) var(--space-base);background:var(--background-color-alt);border:var(--border-width) solid var(--border-color);border-radius:var(--border-radius);box-shadow:0 4px 16px rgba(0,0,0,0.12);font-family:var(--font-family-sans);font-size:var(--font-size)}.cookie-notice[hidden]{display:none}.cookie-notice p{flex:1;margin:0}.cookie-notice button{flex-shrink:0;padding:calc(var(--space-base) / 4) var(--space-base);background:var(--color-secondary);color:var(--color-white);border:0;border-radius:var(--border-radius);font:inherit;font-weight:700;cursor:pointer}.cookie-notice button:hover,.cookie-notice button:focus-visible{filter:brightness(0.9)}.one-liner{overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}</style>
+
+</head>
+<body>
+<header class="header">
+  <a href="/">
+    <img src="/logo_simplified.png" alt="DOTGEARS" width="256" height="256">
+  </a>
+  <h2>\ Simply fun /</h2>
+  
+<nav class="lang-switch" aria-label="Language">
+  <strong lang="en" aria-current="true">English</strong>
+  <a href="https://dotgears.vn/" lang="vi" hreflang="vi">Tiếng Việt</a>
+</nav>
+</header>
+
+<main>
+<div class="products-list content-medium">
+  <ul>
+    <li>
+      <a href="/games/boop"><img src="/img/boop_icon_256.png" alt="">BOOP</a>
+      <p>Get the ball in the basket. Sounds easy? Not quite!</p>
+    </li>
+    <li>
+      <a href="/games/ninja-spinki-challenges"><img src="/img/ninja_spinki_challenges_icon_256.png" alt="">Ninja Spinki Challenges</a>
+      <p>Being a ninja is hard. Ninja training is super hard. Ninja training with Spinki? Don't even ask.</p>
+    </li>
+    <li>
+      <a href="/games/swing-copter-2"><img src="/img/swingcopters2_icon_256.png" alt="">Swing Copters 2</a>
+      <p>Flying is serious business now. Come clock in at Copters Inc.!</p>
+    </li>
+    <li>
+      <a href="/games/swing-copters"><img src="/img/swingcopters_icon_256.png" alt="">Swing Copters</a>
+      <p>Flying with a propeller on your head is harder than it looks. Much, much harder.</p>
+    </li>
+    <li>
+      <a href="/games/flappy-birds-family"><img src="/img/flappybirds_family_icon_256.png" alt="">Flappy Birds Family</a>
+      <p>Flappy Birds, now with family, friends and brand-new obstacles! Gear up for an epic flap-fest where everyone can join in (and everyone can crash).</p>
+    </li>
+    <li>
+      <a href="/games/super-ball-juggling"><img src="/img/superball_juggling_icon_256.png" alt="">Super Ball Juggling</a>
+      <p>How many times can you juggle these two balls? Spoiler: fewer than you think.</p>
+    </li>
+    <li>
+      <a href="/games/flappybird"><img src="/img/flappybird_original_icon_256.png" alt="">FlappyBird Original</a>
+      <p>How far can I fly? Is this a joke? Wait, this game has its own Wikipedia page? How is that even possible?</p>
+    </li>
+    <li>
+      <a href="/games/shuriken-block"><img src="/img/shuriken_block_icon_256.png" alt="">Shuriken Block</a>
+      <p>Test your reflexes in some seriously intense blocking practice. Blink and you'll miss it.</p>
+    </li>
+  </ul>
+</div>
+
+<h4 id="news">News</h4>
+<div class="items-list content-medium">
+  <ul>
+    <li>
+      <a href="/2022/new-website/">Shiny new website!</a>
+      <time datetime="2022-02-07">Feb 7, 2022</time>
+    </li>
+  </ul>
+</div>
+
+<h4 id="about">About</h4>
+<p>DOTGEARS (.GEARS) is a software development company based in Hanoi, Vietnam.</p>
+
+<p>We make bite-sized mobile games. They’re light-hearted, easy to understand and kid-friendly. They’re also extremely difficult and way too much fun. Please don’t throw your phone.</p>
+
+<p>Now for the serious bit. We operate under the laws of Vietnam:</p>
+<blockquote>
+  <ul>
+    <li>Business Name: DOTGEARS COMPANY LIMITED</li>
+    <li>Representative: Nguyen Ha Dong</li>
+    <li>Business Address: 16th Floor, Daeha Business Center building, 360 Kim Ma street, Giang Vo ward, Hanoi, Vietnam</li>
+    <li>Registration ID/Tax ID: 0401633095</li>
+    <li>Established Date: 20 Nov 2014</li>
+    <li>Capital: 1,500,000,000 VND</li>
+    <li>Area of Service: Worldwide</li>
+    <li>Main Business: Software Development</li>
+  </ul>
+</blockquote>
+
+<p>Got a question, found a bug, or want to brag about a high score? Email us at <a href="mailto:contact@dotgears.com">contact@dotgears.com</a>.
+We read every message, but how fast we reply depends on how busy the inbox is.</p>
+
+<p>Thanks for stopping by!</p>
+
+<ul>
+  <li><a href="/faq.html">Frequently Asked Questions</a></li>
+  <li><a href="/privacy.html">Privacy Policy</a></li>
+  <li><a href="/tos.html">Terms of Service</a></li>
+  <li><a href="/cookies.html">Cookie Notice</a></li>
+</ul>
+
+</main>
+<footer class="footer">
+  <p><small>Copyright © 2011 - 2026 DOTGEARS Company Limited</small></p>
+  <p><small>This website was made using <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>. Theme by <a href="https://oinam.github.io/oinam-jekyll/" target="_blank">Oinam Jekyll</a>.</small></p>
+</footer>
+
+<div class="cookie-notice" id="cookie-notice" role="region" aria-label="Cookie notice" hidden>
+  <p>This website uses zero cookies and zero tracking. We'd rather eat the cookies. <a href="/cookies.html">Learn more</a></p>
+  <button type="button">Got it</button>
+</div>
+<script>
+  (function () {
+    // The dismissal is kept in localStorage, never a cookie (see the cookie notice page).
+    var key = 'cookie-notice-dismissed';
+    var notice = document.getElementById('cookie-notice');
+    try {
+      if (localStorage.getItem(key)) return;
+    } catch (e) {}
+    notice.hidden = false;
+    notice.querySelector('button').addEventListener('click', function () {
+      notice.hidden = true;
+      try { localStorage.setItem(key, '1'); } catch (e) {}
+    });
+  })();
+</script>
+
+</body>
+</html>

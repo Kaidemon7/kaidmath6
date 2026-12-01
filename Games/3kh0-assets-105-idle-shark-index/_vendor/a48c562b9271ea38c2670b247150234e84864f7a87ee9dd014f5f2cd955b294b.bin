@@ -1,0 +1,130 @@
+<!DOCTYPE HTML>
+<html lang=en style=min-height:100%>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<meta charset=utf-8>
+<meta name=robots content=noindex>
+<title>Toby's services</title>
+<style>
+	:root {
+		color-scheme: light dark;
+	}
+	body {
+		font-size: 16pt;
+		height: 100%;
+		padding: 0;
+		margin: 0;
+		background: light-dark(white, black);
+		color: light-dark(black, white);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		flex-direction: column;
+		font-family: monospace;
+	}
+	ul {
+		margin-block: 1px;
+	}
+	a,
+	a:visited {
+		color: light-dark(blue, red);
+	}
+	li:is(:focus-within, :hover)::marker{
+		content: "X ";
+	}
+	a:is(:hover, :focus-visible) {
+		text-decoration-style: wavy;
+	}
+	footer {
+		font-size: 69%;
+	}
+</style>
+<span>I am <a rel=me href=/ >Toby</a></span>
+<span>These are my web services.</span>
+<div>
+	<hr>
+	<span>public services<sup>1</sup></span>
+	<ul>
+		<li>
+			<a target=_blank rel=me href=//shark.tobot.dev>Shark Game</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//ms.tobot.dev>Minesweeper without any client-side JavaScript</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//cosmeredle.tobot.dev>Cosmeredle</a> - Wordle for <a target=_blank rel=noreferrer href=https://coppermind.net>Cosmere</a> characters
+		</li>
+		<li>
+			<a target=_blank rel=me href=ircs://irc.tobot.dev>IRC server</a> - Powered by <a target=_blank rel=noreferrer href=https://ergo.chat>Ergo</a>
+		</li>
+	</ul>
+	<hr>
+	<span>restricted services<sup>2</sup></span>
+	<ul>
+		<li>
+			<a target=_blank rel=me href=//git.tobot.dev>git server</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//rss.tobot.dev>rss feed collector</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//book.tobot.dev>digital library</a> using <a target=_blank rel=noreferrer href=https://www.audiobookshelf.org>Audiobookshelf</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//foundry.tobot.dev>Foundry VTT instance</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//znc.tobot.dev>IRC bouncer</a> - Powered by <a target=_blank rel=noreferrer href=https://znc.in>ZNC</a>
+		</li>
+	</ul>
+	<hr>
+	<span>private services<sup>3</sup></span>
+	<ul>
+		<li>
+			<a target=_blank rel=me href=//tobot.dev>home server</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//images.tobot.dev>immich server</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//nextcloud.tobot.dev>Nextcloud server</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=//files.tobot.dev>TrueNAS server</a>
+		</li>
+	</ul>
+	<hr>
+	<span>I also exist otherwise</span>
+	<ul>
+		<li>
+			<a target=_blank rel=me href=https://github.com/Toby222>GitHub</a>
+		</li>
+		<li>
+			<a target=_blank rel=me href=mailto:toby@tobot.dev>My E-Mail</a>
+		</li>
+	</ul>
+	<hr>
+	<div id=quotes>
+		<figure>
+			<blockquote cite=https://coppermind.net/wiki/Knights_Radiant#Immortal_Words>
+				Life before death.<br>
+				Strength before weakness.<br>
+				Journey before destination.
+			</blockquote>
+			<figcaption><cite><a href=https://coppermind.net/wiki/Knights_Radiant#Immortal_Words>The First Ideal of the Knights Radiant</a></cite></figcaption>
+		</figure>
+		<figure>
+			<blockquote cite=https://afd-verbot.jetzt/>
+				FCK<br>
+				AFD
+			</blockquote>
+			<figcaption><cite><a href=https://afd-verbot.jetzt>AFD-Verbot</a></cite></figcaption>
+		</figure>
+	</div>
+	<hr>
+	<footer>
+		<sup>1</sup>for anyone<br>
+		<sup>2</sup>for myself, friends, and potential weirdos that ask me for it<br>
+		<sup>3</sup>for myself<br>
+		<sup>4</sup>for nobody, not even me
+	</footer>
+</div>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Information | webretro</title>
+		<style>
+			body {
+				color: white;
+				background-color: #101010;
+				font-family: sans-serif;
+				text-align: center;
+			}
+			
+			a {
+				color: #3ec3f0;
+			}
+			
+			a.biglink {
+				font-size: 22px;
+				display: block;
+				margin: 10px;
+				width: max-content;
+				position: relative;
+				margin-left: 50%;
+				transform: translateX(-50%);
+			}
+			
+			p.breaker {
+				margin-top: 100px;
+			}
+			
+			ul {
+				list-style: none;
+				padding: 0px;
+			}
+			
+			ul li {
+				margin-bottom: 8px;
+			}
+			
+			.void {
+				text-decoration: line-through;
+				pointer-events: none;
+				user-select: none;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Information | webretro</h1>
+		<br>
+		<h2><a target="_blank" href="_vendor/fe79a3b137a689e61974652d2a0611af2da1452ddf1cf19e2ada12e59184e1c1.bin">Official Instance</a> <span id="detector"></span></h2>
+		<h2><a href="changelog.html">Changelog</a></h2>
+		<p class="breaker"></p>
+		<div id="legal">
+			<h2>Policies and Terms (Applies to the official instance only)</h2>
+			<a class="biglink" href="privacy.html">Privacy Policy</a>
+			<a class="biglink" href="tos.html">Terms and Conditions</a>
+			<a class="biglink" href="cookiepolicy.html">Cookie Policy</a>
+		</div>
+		<p class="breaker"></p>
+		<h2>Contact Me</h2>
+		<p>Report bugs/issues or make feature requests <a target="_blank" href="_vendor/630b39a7bf597bbc01b5c4881279360bb8b214712d40e473ff553fe917b37e95.bin">here</a>!</p>
+		<p>Discord: <a target="_blank" href="_vendor/62eb71e54dc34c9757d94466ac317d5d1deee2435cfeab9f59e753e09f7fffc1.bin">OlyB#9420</a> (preferred method)</p>
+		<p>Join the <a target="_blank" href="_vendor/399221fd18187cbdaf1a5ae01833a2d898ef861d8b1b14645f09c76f17880d71.bin">libretro</a> or <a target="_blank" href="_vendor/2f5a0cbea6089d524d0d207aaee63fbac2f0c85c0910ba7cd92bf322245c7b5b.bin">TitaniumNetwork</a> discord server if you need a mutual server to DM me. I do not usually accept friend requests.</p>
+		<p>E-mail: <a target="_blank" href="mailto:olyb@titaniumnetwork.org">olyb@titaniumnetwork.org</a></p>
+		<p class="breaker"></p>
+		<h2>More Information</h2>
+		<h4>Go to the <a target="_blank" href="_vendor/6085c5d0ea0e5506e5766b9256ea827ccbbb428de0e214466a2c2e15899aaa65.bin">GitHub</a> for more information!<h4>
+		<p class="breaker"></p>
+		<script>
+		var detector = document.getElementById("detector");
+		if (["binbashbanana.github.io"].includes(window.location.hostname)) {
+			detector.textContent = "(current instance is official)";
+			detector.style.color = "#80ff80";
+		} else {
+			detector.textContent = "(current instance is NOT official)";
+			detector.style.color = "#ff8080";
+			document.getElementById("legal").classList.add("void");
+		}
+		</script>
+	</body>
+</html>
